@@ -3,106 +3,82 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>PopupBlock</title>
+<title>PopupBlock - Safari 팝업·광고 새 창 차단 (아이폰)</title>
 <meta name="google-site-verification" content="wu0kTNXNb_NebXhicN5lYZs1p0iQAdHlku3ieUUSeoY">
 <meta name="naver-site-verification" content="47d836c579fd7a4bbbcbc9cbb7377ff9255db1b5">
 <meta name="description" content="영상 재생 버튼을 눌렀는데 광고 새 탭이 열리나요? PopupBlock은 누르지 않은 광고 창과 탭 바꿔치기를 iPhone Safari에서 막는 확장 프로그램입니다. 개인정보 수집 없음.">
 <link rel="canonical" href="https://getpopupblock.app/">
+<link rel="alternate" hreflang="ko" href="https://getpopupblock.app/">
+<link rel="alternate" hreflang="en" href="https://getpopupblock.app/en/">
+<link rel="alternate" hreflang="ja" href="https://getpopupblock.app/ja/">
+<link rel="alternate" hreflang="es" href="https://getpopupblock.app/es/">
+<link rel="alternate" hreflang="x-default" href="https://getpopupblock.app/en/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PopupBlock">
-<meta property="og:title" content="PopupBlock - Safari 팝업·광고 새 창 차단">
+<meta property="og:title" content="PopupBlock - Safari 팝업·광고 새 창 차단 (아이폰)">
 <meta property="og:description" content="영상 재생 버튼을 눌렀는데 광고 새 탭이 열리나요? PopupBlock은 누르지 않은 광고 창과 탭 바꿔치기를 iPhone Safari에서 막는 확장 프로그램입니다. 개인정보 수집 없음.">
 <meta property="og:url" content="https://getpopupblock.app/">
-<meta property="og:image" content="https://getpopupblock.app/icon.png">
+<meta property="og:image" content="https://getpopupblock.app/img/og-ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
-<meta name="twitter:card" content="summary">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=site-banner-home">
-<link rel="icon" href="favicon.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="style.css">
-<script src="lang.js"></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PopupBlock", "operatingSystem": "iOS, iPadOS", "applicationCategory": "UtilitiesApplication", "applicationSubCategory": "Safari extension", "description": "누르지 않은 광고 새 창과 탭 바꿔치기, 광고 사이트로의 자동 이동을 Safari에서 막는 확장 프로그램. 개인정보를 수집하지 않습니다.", "url": "https://getpopupblock.app/", "downloadUrl": "https://apps.apple.com/app/id6837265236", "image": "https://getpopupblock.app/icon.png", "inLanguage": ["ko", "en"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "author": {"@type": "Person", "name": "Doogie Lee"}}, {"@type": "WebSite", "name": "PopupBlock", "url": "https://getpopupblock.app/", "inLanguage": ["ko", "en"]}]}</script>
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
 <!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "SoftwareApplication", "name": "PopupBlock", "operatingSystem": "iOS, iPadOS", "applicationCategory": "UtilitiesApplication", "applicationSubCategory": "Safari extension", "description": "영상 재생 버튼을 눌렀는데 광고 새 탭이 열리나요? PopupBlock은 누르지 않은 광고 창과 탭 바꿔치기를 iPhone Safari에서 막는 확장 프로그램입니다. 개인정보 수집 없음.", "url": "https://getpopupblock.app/", "downloadUrl": "https://apps.apple.com/app/id6837265236", "image": "https://getpopupblock.app/icon.png", "inLanguage": "ko", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "author": {"@type": "Person", "name": "Doogie Lee"}}, {"@type": "WebSite", "name": "PopupBlock", "url": "https://getpopupblock.app/", "inLanguage": "ko"}]}</script>
 </head>
 <body>
 <main>
-  <nav><a class="home" href="./"><img src="icon.png" alt="">PopupBlock</a><a id="switch" class="lang" href="?lang=en">English</a></nav>
+  <nav><a class="home" href="/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">도움말 글</a></nav>
+<p class="suggest" id="suggest" hidden></p>
+<script>(function(){var l=(navigator.language||"").toLowerCase();if(l.indexOf("ko")===0)return;var k=l.indexOf("ja")===0?"ja":l.indexOf("es")===0?"es":"en";var t={"en": "View this page in English", "ja": "日本語のページを見る", "es": "Ver esta página en español"};var p=document.getElementById("suggest");p.innerHTML='<a href="/'+k+'/" lang="'+k+'">'+t[k]+' →</a>';p.hidden=false;})();</script>
 
   <div class="hero">
-    <img src="icon.png" alt="PopupBlock">
+    <img src="/icon.png" alt="PopupBlock">
     <h1>PopupBlock</h1>
-    <p class="lead" lang-only="ko">원치 않는 새 창과 탭 납치를 Safari에서 막습니다.</p>
-    <p class="lead" lang-only="en">Stops unwanted pop-ups and hijacked tabs in Safari.</p>
-    <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=site-home&amp;mt=8" lang-only="ko"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="48"></a><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=site-home&amp;mt=8" lang-only="en"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="48"></a></p>
+    <p class="lead">원치 않는 새 창과 탭 납치를 Safari에서 막습니다.</p>
+    <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=site-home&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="48"></a></p>
+    <p class="try"><a class="btn-secondary" href="/demo.html?lang=ko">직접 눌러 보기</a></p>
+    <p class="price">무료 · Pro는 한 번 결제 · 7일 무료 체험</p>
   </div>
 
-  <div lang-only="ko">
-    <h2>Safari의 일부처럼</h2>
-    <div class="shots"><img src="img/screen-1-demo-blocked.jpg" alt="Safari에서 광고 새 창을 막고 아래에 뜬 알림" width="230" height="500" loading="lazy"><img src="img/screen-3-app-home.jpg" alt="PopupBlock 앱 첫 화면과 켜는 방법" width="230" height="500" loading="lazy"><img src="img/screen-4-pro.jpg" alt="무료와 Pro가 막는 수법 목록" width="230" height="500" loading="lazy"></div>
-    <div class="card">
+  <h2>Safari의 일부처럼</h2>
+  <div class="shots"><img src="/img/screen-1-demo-blocked.jpg" alt="Safari에서 광고 새 창을 막고 아래에 뜬 알림" width="230" height="500" loading="lazy"><img src="/img/screen-3-app-home.jpg" alt="PopupBlock 앱 첫 화면과 켜는 방법" width="230" height="500" loading="lazy"><img src="/img/screen-4-pro.jpg" alt="무료와 Pro가 막는 수법 목록" width="230" height="500" loading="lazy"></div>
+  <div class="card">
       <div class="qa"><p class="q">애플 기본 디자인 그대로</p><p class="a">애플 기본 UI로 만들어 Safari와 iOS 화면에 자연스럽게 어우러집니다. iOS 26에서는 Liquid Glass 디자인을 그대로 따릅니다.</p></div>
-      <div class="qa"><p class="q">보던 화면을 가리지 않는 알림</p><p class="a">광고 창을 막으면 화면 아래에 작은 알림만 잠깐 뜹니다. 필요한 창이었다면 "이번만 열기"를 누르면 됩니다.</p></div>
+      <div class="qa"><p class="q">보던 화면을 가리지 않는 알림</p><p class="a">광고 창을 막으면 화면 아래에 작은 알림만 잠깐 뜹니다. 필요한 창이었다면 &quot;이번만 열기&quot;를 누르면 됩니다.</p></div>
       <div class="qa"><p class="q">아무것도 수집하지 않음</p><p class="a">계정도 서버도 없습니다. 모든 판단은 기기 안에서 이루어집니다.</p></div>
-    </div>
+  </div>
 
-    <h2>시작하기</h2>
-    <div class="card"><ol>
+  <h2>시작하기</h2>
+  <div class="card"><ol>
       <li><span><b>설정</b> 앱을 엽니다</span></li>
       <li><span><b>앱 › Safari › 확장 프로그램</b>으로 이동합니다</span></li>
       <li><span><b>PopupBlock</b>을 켭니다</span></li>
       <li><span><b>모든 웹사이트</b>를 <b>허용</b>으로 바꿉니다</span></li>
-    </ol></div>
+  </ol></div>
 
-    <h2>문제 해결</h2>
-    <div class="card"><p><a href="guide/new-tab-ads/">광고 새 탭이 계속 열릴 때 해결법</a></p><p><a href="guide/popup-block-not-working/">팝업 차단을 켰는데도 광고 창이 뜨는 이유</a></p></div>
+  <h2>자주 겪는 문제</h2>
+  <div class="card"><p><a href="/guide/new-tab-ads/">아이폰 Safari에서 광고 새 탭이 계속 열릴 때 해결법</a></p><p><a href="/guide/popup-block-not-working/">Safari 팝업 차단을 켰는데도 광고 창이 뜨는 이유</a></p><p><a href="/guide/click-hijacking/">영상 재생 버튼을 누르면 다른 사이트로 넘어갈 때</a></p><p><a href="/guide/tab-under/">보던 페이지가 갑자기 광고 페이지로 바뀔 때 (탭 바꿔치기)</a></p><p><a href="/guide/fake-close-button/">광고 X 버튼을 눌렀는데 광고가 열릴 때 (가짜 닫기 버튼)</a></p><p><a href="/guide/safari-redirects/">아이폰 사파리 리다이렉트 차단: 저절로 이상한 사이트로 이동할 때</a></p><p><a href="/guide/fake-virus-warning/">아이폰에 &quot;바이러스가 발견되었습니다&quot;, &quot;당첨&quot; 경고창이 뜰 때 대처법</a></p><p><a href="/guide/extension-not-working/">아이폰 사파리 확장 프로그램이 안 될 때 확인할 7가지</a></p><p><a href="/guide/">도움말 글 전체 보기 →</a></p></div>
 
-    <h2>자주 묻는 질문</h2>
-    <div class="card">
-      <div class="qa"><p class="q">켰는데도 막히지 않아요.</p><p class="a">설정 › 앱 › Safari › 확장 프로그램 › PopupBlock에서 "모든 웹사이트"가 "허용"인지 확인하세요. 이미 열려 있던 탭은 새로고침해야 적용됩니다.</p></div>
-      <div class="qa"><p class="q">필요한 창까지 막혔어요.</p><p class="a">화면 아래 알림에서 "이번만 열기"를 누르면 바로 열립니다. 자주 쓰는 사이트라면 "이 사이트 항상 허용"을 누르세요.</p></div>
+  <h2>자주 묻는 질문</h2>
+  <div class="card">
+      <div class="qa"><p class="q">켰는데도 막히지 않아요.</p><p class="a">설정 › 앱 › Safari › 확장 프로그램 › PopupBlock에서 &quot;모든 웹사이트&quot;가 &quot;허용&quot;인지 확인하세요. 이미 열려 있던 탭은 새로고침해야 적용됩니다.</p></div>
+      <div class="qa"><p class="q">필요한 창까지 막혔어요.</p><p class="a">화면 아래 알림에서 &quot;이번만 열기&quot;를 누르면 바로 열립니다. 자주 쓰는 사이트라면 &quot;이 사이트 항상 허용&quot;을 누르세요.</p></div>
       <div class="qa"><p class="q">무료와 Pro는 무엇이 다른가요?</p><p class="a">무료로 일반적인 광고 새 창과 새 탭, 투명 링크를 막습니다. Pro는 한 번 결제로 탭 바꿔치기, 사이트 주소로 포장한 광고, 차단 후 새로고침, 바꿔치기 링크, 저절로 광고 사이트로 넘어가는 접속 납치, 가짜 닫기 버튼까지 막습니다. 처음 7일은 Pro를 무료로 체험할 수 있습니다.</p></div>
-      <div class="qa"><p class="q">다른 기기에서 산 Pro를 쓰고 싶어요.</p><p class="a">PopupBlock 앱을 열고 "구매 복원"을 누르세요. 같은 Apple 계정이면 추가 요금 없이 복원됩니다.</p></div>
+      <div class="qa"><p class="q">다른 기기에서 산 Pro를 쓰고 싶어요.</p><p class="a">PopupBlock 앱을 열고 &quot;구매 복원&quot;을 누르세요. 같은 Apple 계정이면 추가 요금 없이 복원됩니다.</p></div>
       <div class="qa"><p class="q">배너 광고도 지워 주나요?</p><p class="a">아니요. PopupBlock은 원치 않는 새 창과 페이지 이동을 막는 데 집중합니다. 배너를 지우는 광고 차단기와 함께 써도 됩니다.</p></div>
-      <div class="qa"><p class="q">막히지 않는 사이트가 있어요.</p><p class="a">Safari 주소창의 페이지 메뉴 › PopupBlock에서 "진단 기록"을 켜고 문제를 한 번 재현한 뒤, 기록을 복사해 아래 이메일로 보내 주세요.</p></div>
-    </div>
-
-    <h2>문의</h2>
-    <div class="card"><p><a href="mailto:support@getpopupblock.app">support@getpopupblock.app</a></p></div>
-    <p class="footer"><a href="guide/">도움말 글</a> · <a href="privacy.html">개인정보 처리방침</a> · <a href="demo.html">데모 페이지</a></p>
+      <div class="qa"><p class="q">막히지 않는 사이트가 있어요.</p><p class="a">Safari 주소창의 페이지 메뉴 › PopupBlock에서 &quot;진단 기록&quot;을 켜고 문제를 한 번 재현한 뒤, 기록을 복사해 아래 이메일로 보내 주세요.</p></div>
   </div>
 
-  <div lang-only="en">
-    <h2>Feels like part of Safari</h2>
-    <div class="shots"><img src="img/screen-1-demo-blocked.jpg" alt="Notice at the bottom of Safari after a pop-up is blocked" width="230" height="500" loading="lazy"><img src="img/screen-3-app-home.jpg" alt="PopupBlock app home screen with setup steps" width="230" height="500" loading="lazy"><img src="img/screen-4-pro.jpg" alt="What Free and Pro block" width="230" height="500" loading="lazy"></div>
-    <div class="card">
-      <div class="qa"><p class="q">Apple's native design</p><p class="a">Built with Apple's native interface, so it blends right into Safari and iOS. On iOS 26 it follows the Liquid Glass design.</p></div>
-      <div class="qa"><p class="q">A notice that stays out of the way</p><p class="a">When a pop-up is blocked, a small notice appears at the bottom of the page. If you needed that window, tap "Open Once".</p></div>
-      <div class="qa"><p class="q">Collects nothing</p><p class="a">No account, no server. Every decision happens on your device.</p></div>
-    </div>
+  <h2>문의</h2>
+  <div class="card"><p><a href="mailto:support@getpopupblock.app">support@getpopupblock.app</a></p></div>
+  <p class="footer"><a href="/guide/">도움말 글</a> · <a href="/privacy.html">개인정보 처리방침</a> · <a href="/demo.html?lang=ko">데모 페이지</a></p>
 
-    <h2>Get Started</h2>
-    <div class="card"><ol>
-      <li><span>Open the <b>Settings</b> app</span></li>
-      <li><span>Go to <b>Apps › Safari › Extensions</b></span></li>
-      <li><span>Turn on <b>PopupBlock</b></span></li>
-      <li><span>Set <b>All Websites</b> to <b>Allow</b></span></li>
-    </ol></div>
-
-    <h2>FAQ</h2>
-    <div class="card">
-      <div class="qa"><p class="q">I turned it on, but nothing is blocked.</p><p class="a">In Settings › Apps › Safari › Extensions › PopupBlock, make sure "All Websites" is set to "Allow". Tabs that were already open need to be reloaded.</p></div>
-      <div class="qa"><p class="q">A window I wanted was blocked.</p><p class="a">Tap "Open Once" in the notice at the bottom of the page. For sites you use often, tap "Always Allow This Site".</p></div>
-      <div class="qa"><p class="q">What's the difference between Free and Pro?</p><p class="a">Free blocks common pop-up ads, hijacked new tabs and invisible links. Pro, a one-time purchase, also stops tab-under tricks, ads disguised behind the site's own address, reloads after a block, swapped links, pages that redirect to ads on their own and fake close buttons. You can try Pro free for 7 days.</p></div>
-      <div class="qa"><p class="q">How do I use Pro on another device?</p><p class="a">Open the PopupBlock app and tap "Restore Purchase". With the same Apple Account, there is no extra charge.</p></div>
-      <div class="qa"><p class="q">Does it remove banner ads?</p><p class="a">No. PopupBlock focuses on stopping unwanted windows and redirects. You can use it together with a banner ad blocker.</p></div>
-      <div class="qa"><p class="q">A site still gets through.</p><p class="a">In Safari, open the page menu › PopupBlock, turn on "Diagnostic Log", reproduce the problem once, then copy the log and email it to us.</p></div>
-    </div>
-
-    <h2>Contact</h2>
-    <div class="card"><p><a href="mailto:support@getpopupblock.app">support@getpopupblock.app</a></p></div>
-    <p class="footer"><a href="guide/en/new-tab-ads/">Help articles</a> · <a href="privacy.html">Privacy Policy</a> · <a href="demo.html">Demo page</a></p>
-  </div>
-
+  <p class="langs"><b>한국어</b> · <a href="/en/" hreflang="en" lang="en">English</a> · <a href="/ja/" hreflang="ja" lang="ja">日本語</a> · <a href="/es/" hreflang="es" lang="es">Español</a></p>
   <p class="copy">© 2026 Doogie Lee</p>
 </main>
 </body>
