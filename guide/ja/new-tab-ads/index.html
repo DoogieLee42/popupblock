@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safariで広告の新しいタブが勝手に開く原因と止め方</title>
+<meta name="description" content="iPhoneのSafariで再生ボタンを押すと、広告の新しいタブが勝手に開く。その原因と、設定で確認すること、広告タブを止める方法をまとめました。">
+<link rel="canonical" href="https://getpopupblock.app/guide/ja/new-tab-ads/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="Safariで広告の新しいタブが勝手に開く原因と止め方">
+<meta property="og:description" content="iPhoneのSafariで再生ボタンを押すと、広告の新しいタブが勝手に開く。その原因と、設定で確認すること、広告タブを止める方法をまとめました。">
+<meta property="og:url" content="https://getpopupblock.app/guide/ja/new-tab-ads/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=guide-banner-ja-new-tab-ads">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Safariで広告の新しいタブが勝手に開く原因と止め方", "description": "iPhoneのSafariで再生ボタンを押すと、広告の新しいタブが勝手に開く。その原因と、設定で確認すること、広告タブを止める方法をまとめました。", "inLanguage": "ja", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://getpopupblock.app/guide/ja/new-tab-ads/", "image": "https://getpopupblock.app/icon.png", "author": {"@type": "Person", "name": "Doogie Lee"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "ヘルプ", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "Safariで広告の新しいタブが勝手に開く原因と止め方", "item": "https://getpopupblock.app/guide/ja/new-tab-ads/"}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/ja/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">ヘルプ</a></nav>
+  <article>
+<p class="meta">ヘルプ · 2026-12-02</p>
+<h1>Safariで広告の新しいタブが勝手に開く原因と止め方</h1>
+<p class="intro">動画の再生ボタンを押したら、新しいタブで通販サイトや「当選しました！」のページ、アプリのインストール画面が開く。タブを閉じてもう一度押すと、また開く。iPhoneがウイルスに感染したのでしょうか？</p>
+
+<h2>結論</h2>
+<div class="card"><p>ほとんどの場合、<b>原因はiPhoneではなくWebサイトです</b>。特定のサイトでだけ起きるなら、そのサイトの広告スクリプトが強引なだけです。下のチェックを順に試して、それでも続くならSafariの機能拡張で止められます。</p></div>
+
+<h2>なぜ起きるのか</h2>
+<p>無料の動画サイトや漫画サイト、掲示板の一部は、ページの上に<b>見えないレイヤー</b>を重ねたり、再生ボタンに隠れた処理を仕込んだりしています。タップした瞬間に、スクリプトが新しいタブで広告を開きます。</p>
+<p>Safariから見ると、このタブはタップの直後に開いたので<b>あなたが自分で開いたもの</b>に見えます。ログインや決済のウインドウも同じ仕組みで開くため、Safari標準のポップアップブロックは通してしまいます。さらに手の込んだサイトでは、元のページを新しいタブで開き、元のタブのほうを広告に切り替えます（「タブアンダー」と呼ばれます）。</p>
+
+<h2>まず確認すること（無料）</h2>
+<div class="card"><ol>
+  <li><span><b>「ポップアップブロック」をオンにする</b><br>設定 › アプリ › Safari › <b>ポップアップブロック</b>。タップなしで開くウインドウを止めます。</span></li>
+  <li><span><b>「詐欺Webサイトの警告」をオンにする</b><br>同じ画面にあります。既知のフィッシングページを開く前にSafariが警告します。</span></li>
+  <li><span><b>広告ページでは何もタップしない</b><br>「ウイルスが検出されました」「当選しました」「今すぐインストール」といったページは、不安をあおるための広告です。何も押さずにタブを閉じてください。WebページがiPhoneをスキャンしたり、感染させたりすることはできません。</span></li>
+  <li><span><b>心当たりのないプロファイルを確認する</b><br>設定 › 一般 › <b>VPNとデバイス管理</b>。見覚えのないプロファイルがあれば削除します。</span></li>
+  <li><span><b>Safariの機能拡張を見直す</b><br>設定 › アプリ › Safari › <b>機能拡張</b>。入れた覚えのないものはオフにします。</span></li>
+  <li><span><b>Webサイトデータを消去する</b><br>Safariを開くたびに変なページが出るなら、設定 › アプリ › Safari › <b>履歴とWebサイトデータを消去</b>を使います。各サイトからはログアウトされます。</span></li>
+</ol></div>
+
+<h2>それでも開く場合</h2>
+<p>チェックで問題が見つからず、特定のサイトでだけ起きるなら、原因はそのサイトの広告スクリプトです。Safariの設定では、偽装された広告タブと本物のタブを区別できません。<b>タップした瞬間に、本当にリンクを押したのか、開こうとしているページがそのリンクと一致しているかを確かめる</b>機能拡張が必要です。一般的なバナー広告ブロッカーは広告のアドレス一覧で判断するため、アドレスを次々に変えるこうしたサイトの広告は見逃しがちです。</p>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">タップしていない広告ウインドウやタブのすり替えをSafariで止める機能拡張です。自分でタップしたリンクやログイン・決済のウインドウはそのまま開きます。個人情報は収集しません。</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=guide-ja-new-tab-ads&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Storeからダウンロード" height="48"></a></p>
+  <p class="cta-sub"><a href="/demo.html">デモページで実際に試す →</a></p>
+</div>
+
+
+<p>PopupBlockは、よくあるポップアップタブと見えないリンクのレイヤーを無料でブロックします。買い切りのProでは、さらにタブアンダー、サイト自身のアドレスに偽装した広告、ブロック後の再読み込み、タップした瞬間にすり替わるリンク、勝手に広告へ移動するページ、偽の閉じるボタンも止めます。Proは7日間無料で試せます。</p>
+
+  </article>
+  <p class="copy"><a href="/ja/">PopupBlock</a> · <a href="/guide/">ヘルプ</a> · <a href="/privacy.html">プライバシーポリシー</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>

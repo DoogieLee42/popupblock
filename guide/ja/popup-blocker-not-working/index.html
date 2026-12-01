@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Safariのポップアップブロックが効かない理由と対策</title>
+<meta name="description" content="iPhoneでSafariの「ポップアップブロック」をオンにしているのに、広告タブが開く。ポップアップブロックが実際に止めるものと、すり抜ける手口、その止め方を解説します。">
+<link rel="canonical" href="https://getpopupblock.app/guide/ja/popup-blocker-not-working/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="Safariのポップアップブロックが効かない理由と対策">
+<meta property="og:description" content="iPhoneでSafariの「ポップアップブロック」をオンにしているのに、広告タブが開く。ポップアップブロックが実際に止めるものと、すり抜ける手口、その止め方を解説します。">
+<meta property="og:url" content="https://getpopupblock.app/guide/ja/popup-blocker-not-working/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=guide-banner-ja-popup-blocker-not-working">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Safariのポップアップブロックが効かない理由と対策", "description": "iPhoneでSafariの「ポップアップブロック」をオンにしているのに、広告タブが開く。ポップアップブロックが実際に止めるものと、すり抜ける手口、その止め方を解説します。", "inLanguage": "ja", "datePublished": "2026-12-02", "dateModified": "2026-12-02", "mainEntityOfPage": "https://getpopupblock.app/guide/ja/popup-blocker-not-working/", "image": "https://getpopupblock.app/icon.png", "author": {"@type": "Person", "name": "Doogie Lee"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "ヘルプ", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "Safariのポップアップブロックが効かない理由と対策", "item": "https://getpopupblock.app/guide/ja/popup-blocker-not-working/"}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/ja/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">ヘルプ</a></nav>
+  <article>
+<p class="meta">ヘルプ · 2026-12-02</p>
+<h1>Safariのポップアップブロックが効かない理由と対策</h1>
+<p class="intro">設定 › アプリ › Safari › ポップアップブロックはオンになっている。それなのに、一部のサイトではタップするたびに新しいタブが開く。ポップアップブロックが壊れているわけではありません。こうした広告は、ポップアップブロックをすり抜けるように作られています。</p>
+
+<h2>「ポップアップブロック」が実際に止めるもの</h2>
+<div class="card"><p>ページが<b>勝手に</b>開くウインドウです。読み込んだ瞬間、一定時間後、スクロールしているだけのときなど。これらは確実にブロックされます。</p></div>
+
+<h2>すり抜けるものとその理由</h2>
+<p>Safariは<b>タップの直後</b>に開くウインドウを許可します。本物の「新規タブで開く」やログイン、決済のウインドウがそうやって開くからです。強引な広告は、このタップを利用します。</p>
+<div class="card"><ol>
+  <li><span><b>見えないオーバーレイ</b>：透明なリンクがページを覆い、どこを押しても広告を押したことになります。</span></li>
+  <li><span><b>乗っ取られた再生ボタン</b>：動画の再生ボタンが、まず広告タブを開きます。</span></li>
+  <li><span><b>すり替わるリンク</b>：普通のリンクが、タップした瞬間に行き先を変えます。</span></li>
+  <li><span><b>タブアンダー</b>：見ていたページが新しいタブで開き、元のタブは広告に切り替わります。</span></li>
+  <li><span><b>本物のリンクに便乗するタブ</b>：本物のリンクを押すと、一緒に広告タブも開きます。</span></li>
+  <li><span><b>偽の閉じるボタン</b>：広告の×そのものが広告へのリンクです（<a href="/guide/ja/fake-close-button/">詳しく</a>）。</span></li>
+  <li><span><b>読み込み後のリダイレクト</b>：タップすらなく、数秒後にページが広告サイトへ移動します。これはポップアップではなくリダイレクトなので、「ポップアップブロック」の対象外です。</span></li>
+</ol></div>
+
+<h2>先に確認しておきたいこと</h2>
+<div class="card"><ul>
+  <li>同じ設定画面で<b>「詐欺Webサイトの警告」</b>をオンにします。</li>
+  <li>設定 › 一般 › VPNとデバイス管理に、入れた覚えのないプロファイルがないか確認します。</li>
+  <li>設定 › アプリ › Safari › 機能拡張に、見覚えのないものがないか確認します。</li>
+  <li>特定のサイトでだけ起きるなら、原因はそのサイトの広告で、iPhoneではありません。</li>
+</ul></div>
+
+<h2>すり抜ける広告を止めるには</h2>
+<p>これらの手口は、ページの中でタップの瞬間にしか見抜けません。本当にリンクを押したのか、開くアドレスがそのリンクと一致しているか、新しいタブが開いた直後に元のタブが移動していないか。ポップアップとリダイレクトをブロックするSafariの機能拡張が、Safari自身の設定と一緒にこれを行います。</p>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">タップしていない広告ウインドウやタブのすり替えをSafariで止める機能拡張です。自分でタップしたリンクやログイン・決済のウインドウはそのまま開きます。個人情報は収集しません。</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=guide-ja-popup-blocker-not-working&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Storeからダウンロード" height="48"></a></p>
+  <p class="cta-sub"><a href="/demo.html">デモページで実際に試す →</a></p>
+</div>
+
+
+<p>PopupBlockの無料版は、よくあるポップアップタブ、見えないオーバーレイ、本物のリンクと一緒に開く広告タブに対応します。Proではさらに、タブアンダー、偽装リダイレクト、ブロック後の再読み込み、すり替わるリンク、読み込み後のリダイレクト、偽の閉じるボタンも止めます。7日間の無料体験があります。</p>
+
+  </article>
+  <p class="copy"><a href="/ja/">PopupBlock</a> · <a href="/guide/">ヘルプ</a> · <a href="/privacy.html">プライバシーポリシー</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>
