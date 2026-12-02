@@ -85,3 +85,5 @@ html[lang="ko"] a[lang-only="ko"], html[lang="en"] a[lang-only="en"] { display: 
 .suggest a { display: inline-block; padding: 8px 16px; border-radius: 999px; background: var(--card); text-decoration: none; }
 /* 일본어: 띄어쓰기가 없어 keep-all이면 문장부호에서만 줄이 바뀜 → 일본어 기본 줄바꿈 규칙으로 */
 html[lang="ja"] body { word-break: normal; line-break: strict; }
+.h1-sub { display: block; font-size: 17px; font-weight: 600; letter-spacing: 0; color: var(--blue); margin-top: 4px; }
+.prose { line-height: 1.6; margin: 0 0 12px; }
