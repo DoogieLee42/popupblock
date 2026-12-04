@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="640" height="300" role="img"><title>A new tab on the site&#x27;s own address forwards to an ad</title><style>
+.bg{fill:#f2f2f7}.panel{fill:#fff;stroke:#d1d1d6}.bar{fill:#e5e5ea}.url{fill:#3c3c43;font-size:15px}
+.t{fill:#1c1c1e;font-size:17px}.s{fill:#6e6e73;font-size:15px}.cap{fill:#1c1c1e;font-size:17px;font-weight:600}
+.ad{fill:#ff3b30}.adt{fill:#fff;font-size:20px;font-weight:700}.ok{fill:#0a84ff}.okt{fill:#fff;font-size:14px;font-weight:600}
+.arrow{stroke:#8e8e93;stroke-width:2;fill:none}.ah{fill:#8e8e93}.dash{fill:none;stroke:#ff3b30;stroke-width:2;stroke-dasharray:6 5}
+.tap{fill:#0a84ff;fill-opacity:.25;stroke:#0a84ff;stroke-width:2}.line{fill:#e5e5ea}
+@media (prefers-color-scheme:dark){.bg{fill:#000}.panel{fill:#1c1c1e;stroke:#38383a}.bar{fill:#2c2c2e}.url{fill:#ebebf5}
+.t,.cap{fill:#fff}.s{fill:#98989d}.line{fill:#2c2c2e}}
+text{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
+</style><rect class="bg" width="640" height="300" rx="18"/><rect class="panel" x="24" y="20" width="264" height="216" rx="14"/>
+<rect class="bar" x="34" y="30" width="244" height="26" rx="8"/>
+<text class="url" x="156.0" y="48" text-anchor="middle">video-site.example/out?u=…</text>
+<text class="s" x="156.0" y="128" text-anchor="middle">Loading…</text>
+<rect class="line" x="48" y="168" width="216" height="7" rx="3"/><rect class="line" x="48" y="182" width="176" height="7" rx="3"/><rect class="line" x="48" y="196" width="216" height="7" rx="3"/>
+<text class="cap" x="156.0" y="266" text-anchor="middle">Looks like the same site</text><path class="arrow" d="M296 128.0H336"/><path class="ah" d="M344 128.0l-10 -6v12z"/><text class="s" x="320.0" y="118.0" text-anchor="middle" style="font-size:13px">forwards</text><rect class="panel" x="352" y="20" width="264" height="216" rx="14"/>
+<rect class="bar" x="362" y="30" width="244" height="26" rx="8"/>
+<text class="url" x="484.0" y="48" text-anchor="middle">ad.example</text>
+<rect class="ad" x="392" y="98" width="184" height="70" rx="10"/><text class="adt" x="484.0" y="140.0" text-anchor="middle">AD</text>
+<rect class="line" x="376" y="188" width="216" height="7" rx="3"/><rect class="line" x="376" y="202" width="176" height="7" rx="3"/><rect class="line" x="376" y="216" width="216" height="7" rx="3"/>
+<text class="cap" x="484.0" y="266" text-anchor="middle">Lands on the ad</text></svg>

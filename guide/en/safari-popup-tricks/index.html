@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>How Pop-up Ads Get Past Safari&#x27;s Blocker: 12 Tricks We Found on Real Sites</title>
+<meta name="description" content="Safari&#x27;s Block Pop-ups is on, yet ads still open new tabs and hijack pages. We tested ad-heavy sites every week and documented 12 tricks they use on iPhone, with diagrams, what you can do, and how each one is caught.">
+<link rel="canonical" href="https://getpopupblock.app/guide/en/safari-popup-tricks/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="How Pop-up Ads Get Past Safari&#x27;s Blocker: 12 Tricks We Found on Real Sites">
+<meta property="og:description" content="Safari&#x27;s Block Pop-ups is on, yet ads still open new tabs and hijack pages. We tested ad-heavy sites every week and documented 12 tricks they use on iPhone, with diagrams, what you can do, and how each one is caught.">
+<meta property="og:url" content="https://getpopupblock.app/guide/en/safari-popup-tricks/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=guide-banner-en-safari-popup-tricks">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "How Pop-up Ads Get Past Safari's Blocker: 12 Tricks We Found on Real Sites", "description": "Safari's Block Pop-ups is on, yet ads still open new tabs and hijack pages. We tested ad-heavy sites every week and documented 12 tricks they use on iPhone, with diagrams, what you can do, and how each one is caught.", "inLanguage": "en", "datePublished": "2026-12-04", "dateModified": "2026-12-04", "mainEntityOfPage": "https://getpopupblock.app/guide/en/safari-popup-tricks/", "image": ["https://getpopupblock.app/img/tricks/tap-popup.svg", "https://getpopupblock.app/img/tricks/blank-window.svg", "https://getpopupblock.app/img/tricks/wrapped.svg", "https://getpopupblock.app/img/tricks/tab-under.svg", "https://getpopupblock.app/img/tricks/reload.svg", "https://getpopupblock.app/img/tricks/overlay.svg", "https://getpopupblock.app/img/tricks/swapped-link.svg", "https://getpopupblock.app/img/tricks/landing-hijack.svg", "https://getpopupblock.app/img/tricks/fake-close.svg", "https://getpopupblock.app/img/tricks/link-plus-tab.svg", "https://getpopupblock.app/img/tricks/same-site-tab.svg", "https://getpopupblock.app/img/tricks/rewritten-after-tap.svg"], "author": {"@type": "Person", "name": "Doogie Lee", "url": "https://getpopupblock.app/en/about/"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "Help", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "How Pop-up Ads Get Past Safari's Blocker: 12 Tricks We Found on Real Sites", "item": "https://getpopupblock.app/guide/en/safari-popup-tricks/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Why do pop-ups still open in Safari when Block Pop-ups is on?", "acceptedAnswer": {"@type": "Answer", "text": "Block Pop-ups only stops windows that open without a tap. Ad scripts open their windows at the moment you tap, or move your current tab instead of opening a new one, so Safari treats them as something you asked for."}}, {"@type": "Question", "name": "What is a tab-under ad?", "acceptedAnswer": {"@type": "Answer", "text": "The page opens a copy of itself in a new tab and sends your original tab to an ad. You keep reading in the new tab and find the ad later. Close the old tab rather than going back in it."}}, {"@type": "Question", "name": "Can an ad blocker stop these tricks?", "acceptedAnswer": {"@type": "Answer", "text": "Partly. List-based ad blockers block known ad servers, so some tricks happen less often. Tricks that use the site's own address or act at the moment of your tap need an extension that watches what each tap leads to."}}, {"@type": "Question", "name": "Is my iPhone infected if Safari keeps opening ads?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. If it only happens on certain sites, it's those sites' ad scripts. If it happens on every site, check Settings › General › VPN &amp; Device Management for a profile you don't recognize."}}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/en/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">Help</a></nav>
+  <article>
+<p class="meta">Guide · 2026-12-04 · By <a href="/en/about/">Doogie Lee</a>, developer of PopupBlock</p>
+<h1>How Pop-up Ads Get Past Safari&#x27;s Blocker: 12 Tricks We Found on Real Sites</h1>
+<p class="intro"><b>Short answer:</b> Safari's Block Pop-ups only stops windows a page opens <b>without</b> a tap. Ad scripts get around it by acting at the exact moment you tap, or by moving the tab you're already on instead of opening a new one. We build a Safari pop-up blocker, and while testing ad-heavy sites over the past weeks we documented 12 separate tricks. Here is each one, what it looks like on your iPhone, and what stops it.</p>
+
+<h2>How we found these</h2>
+<div class="card">
+  <p><b>A weekly watch on real sites.</b> Every week a script opens a list of ad-heavy sites (mostly free video streaming sites) in WebKit, the same engine as Safari on iPhone, as a first-time visitor with no cookies. It taps where people tap: the video player, the middle of the page, an article link and anything that looks like a close button. Each site is opened twice, once with no protection and once with our extension, and the script records every new tab and redirect that gets out.</p>
+  <p><b>Reports from real use.</b> PopupBlock has an opt-in diagnostic log. When something slips through, it shows which page opened what, how long after the tap, and whether Safari counted it as user-initiated. Several tricks below were found this way, with dates.</p>
+  <p><b>Every trick becomes a test.</b> Each one is rebuilt as an automated test that runs before every release, and the tricks you can safely try by hand are on our <a href="/demo.html">public demo page</a>.</p>
+  <p>We don't name the sites. They change domains often, and many aren't sites we'd send anyone to. The diagrams use made-up <code>.example</code> addresses.</p>
+</div>
+
+<h2>The 12 tricks at a glance</h2>
+<div class="card">
+<table class="tricks">
+  <tr><th>#</th><th>Trick</th><th>What you notice</th></tr>
+  <tr><td>1</td><td><a href="#t1">Pop-up on tap</a></td><td>A new tab with an ad after tapping anything</td></tr>
+  <tr><td>2</td><td><a href="#t2">Blank tab, filled in later</a></td><td>An empty tab that turns into an ad</td></tr>
+  <tr><td>3</td><td><a href="#t3">Disguised redirect</a></td><td>A new tab on the same site that forwards to an ad</td></tr>
+  <tr><td>4</td><td><a href="#t4">Tab-under</a></td><td>Your page is in a new tab; the old tab is an ad</td></tr>
+  <tr><td>5</td><td><a href="#t5">Reload after a block</a></td><td>The video jumps back to the start</td></tr>
+  <tr><td>6</td><td><a href="#t6">Invisible overlay</a></td><td>Tapping Play opens an ad</td></tr>
+  <tr><td>7</td><td><a href="#t7">Swapped link</a></td><td>A normal link goes somewhere else</td></tr>
+  <tr><td>8</td><td><a href="#t8">Landing hijack</a></td><td>A page from search turns into an ad by itself</td></tr>
+  <tr><td>9</td><td><a href="#t9">Fake close button</a></td><td>Tapping ✕ opens the ad</td></tr>
+  <tr><td>10</td><td><a href="#t10">Ad tab riding a real link</a></td><td>The right page opens, plus an extra ad tab</td></tr>
+  <tr><td>11</td><td><a href="#t11">Same-site tracker tab</a></td><td>An extra tab on the same site ends up at a casino</td></tr>
+  <tr><td>12</td><td><a href="#t12">Link filled in after the tap</a></td><td>An empty link opens an ad in a new tab</td></tr>
+</table>
+</div>
+
+<h2 id="t1">1. Pop-up on tap</h2>
+<figure><img src="/img/tricks/tap-popup.svg" width="640" height="300" alt="Diagram: tapping Play on a video site opens a new tab on an ad network" loading="lazy"><figcaption>The tap you meant for the video also opens an ad tab.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> the first tap anywhere on the page runs a script that opens an ad in a new tab. Safari allows it, because a window opened right after a tap looks exactly like a sign-in or "open in new tab" button.</p>
+  <p><b>What you can do:</b> close the ad tab without tapping anything in it. A second tap on the video often works, because many of these scripts fire only once per page.</p>
+  <p><b>How it's caught:</b> the extension checks where the new window is going. If it's a different site from the one you're on, it doesn't open. One detail we learned the hard way: some video sites refuse to play if the pop-up call reports it was blocked, so the extension hands the page a fake window instead of an error.</p>
+</div>
+
+<h2 id="t2">2. Blank tab, filled in later</h2>
+<figure><img src="/img/tricks/blank-window.svg" width="640" height="300" alt="Diagram: an empty about:blank tab opens, then a script sends it to a casino site" loading="lazy"><figcaption>The window opens empty, so a check on the address sees nothing to block.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> the script opens an empty tab (<code>about:blank</code>) and sets its real address a moment later. A blocker that only looks at the address when the window opens sees a harmless blank page.</p>
+  <p><b>What you can do:</b> the same as trick 1. Close the tab and go back to the original one.</p>
+  <p><b>How it's caught:</b> blank windows a page opens are watched too. When the script sets the address, it's checked like any other pop-up.</p>
+</div>
+
+<h2 id="t3">3. Disguised redirect</h2>
+<figure><img src="/img/tricks/wrapped.svg" width="640" height="300" alt="Diagram: a new tab opens on the site's own /out?u= address and forwards to an ad" loading="lazy"><figcaption>The new tab starts on the site's own address, then forwards.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> instead of opening the ad directly, the page opens its own address with the ad tucked inside it, like <code>video-site.example/out?u=…</code>. To a simple "is this another site?" check, it's the same site. That page then forwards you to the ad.</p>
+  <p><b>What you can do:</b> watch the address bar. If a tab you didn't ask for starts on the site you're on and changes a second later, it's this trick.</p>
+  <p><b>How it's caught:</b> the extension unpacks the address, including addresses hidden with URL encoding or base64, and blocks it if the real destination is another site.</p>
+</div>
+
+<h2 id="t4">4. Tab-under</h2>
+<figure><img src="/img/tricks/tab-under.svg" width="640" height="300" alt="Diagram: a new tab shows a copy of your page while your original tab is sent to an ad" loading="lazy"><figcaption>You keep watching in the new tab. The ad is waiting in the old one.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> the page opens a copy of itself in a new tab, which Safari brings to the front, then sends the tab you were on to an ad. You don't notice until you switch tabs later. This is the most common reason people search "Safari keeps opening new tabs".</p>
+  <p><b>An iPhone detail:</b> in our logs, Safari on iOS marked a redirect started by a script within about a second of a tap as user-initiated, the same as if you had tapped a link. So "only block redirects nobody asked for" isn't enough here.</p>
+  <p><b>What you can do:</b> keep using the new tab with your page and close the old one. Going back in the old tab often just redirects again.</p>
+  <p><b>How it's caught:</b> once a page opens a copy of itself, a move of the original tab to another site is cancelled before it starts, unless you tapped a real link. We later found sites that send the old tab through a relay address on their own domain first, so that's blocked too.</p>
+</div>
+<p>More on this one: <a href="/guide/en/new-tab-ads/">Safari keeps opening new tabs on iPhone? How to stop it</a></p>
+
+<h2 id="t5">5. Reload after a block</h2>
+<figure><img src="/img/tricks/reload.svg" width="640" height="300" alt="Diagram: after an ad window is blocked, the page reloads and the video goes from 12:40 back to 0:00" loading="lazy"><figcaption>The page punishes the blocked pop-up by restarting your video.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> when the ad window fails to open, the page reloads itself. Your video goes back to the start, which pushes people to turn their blocker off.</p>
+  <p><b>What you can do:</b> not much. The site wants you to turn your blocker off; finding the same video elsewhere is the other option.</p>
+  <p><b>How it's caught:</b> a reload that comes within a few seconds of a blocked pop-up is cancelled before it happens.</p>
+</div>
+
+<h2 id="t6">6. Invisible overlay</h2>
+<figure><img src="/img/tricks/overlay.svg" width="640" height="300" alt="Diagram: a transparent link covers the whole page, so tapping Play opens an ad" loading="lazy"><figcaption>The red dashed box is a link you can't see.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> a transparent link is laid over the whole page. You think you tapped Play; you tapped the ad. Because it's a real link and a real tap, Safari has no reason to stop it.</p>
+  <p><b>What you can do:</b> close the ad tab without tapping anything in it, then try again.</p>
+  <p><b>How it's caught:</b> a link that is large, floating over the page and transparent or empty is treated as an overlay. The tap is cancelled and the layer removed, so your next tap reaches what you were aiming at.</p>
+</div>
+
+<h2 id="t7">7. Swapped link</h2>
+<figure><img src="/img/tricks/swapped-link.svg" width="640" height="300" alt="Diagram: a Next episode link pointing to the same site changes to an ad address when tapped" loading="lazy"><figcaption>The link pointed to episode 2 until you touched it.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> a normal link changes its address in the instant you tap it, or a new link is slipped in under your finger.</p>
+  <p><b>What you can do:</b> long-press the link to see where it goes, then open it from the preview.</p>
+  <p><b>How it's caught:</b> if a link was created or pointed at another site less than a second before your tap, the tap is cancelled. Search engines that rewrite links for tracking are left alone, because the destination doesn't change.</p>
+</div>
+
+<h2 id="t8">8. Landing hijack</h2>
+<figure><img src="/img/tricks/landing-hijack.svg" width="640" height="300" alt="Diagram: a page opened from search results becomes an ad a second or two later with no tap" loading="lazy"><figcaption>No tap at all. It usually only happens on your first visit from search.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> you open a result from Google, start reading, and a second later the page turns into an ad. In one log we received, the page moved 1.2 seconds after it arrived, then again 0.7 seconds later. It usually only happens on a first visit or when you arrive from search.</p>
+  <p><b>What you can do:</b> go back and open the result again. If it keeps happening, that site isn't worth the trouble.</p>
+  <p><b>How it's caught:</b> a move to another site that nobody tapped for, after the page has finished loading and has real content, is cancelled. Our first version waited a fixed time after loading and missed the 0.7-second jump, so it now looks at the state of the page instead of the clock. Link shorteners and "redirecting…" pages still work, because they move while loading or have no content.</p>
+</div>
+
+<h2 id="t9">9. Fake close button</h2>
+<figure><img src="/img/tricks/fake-close.svg" width="640" height="300" alt="Diagram: tapping the close button on a Sale banner opens the shop site" loading="lazy"><figcaption>The ✕ is part of the ad.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> the ✕ on a banner is inside the ad's link, or tapping it runs a script that opens the ad. You tried to close it and got the opposite.</p>
+  <p><b>What you can do:</b> scroll the banner out of view instead of closing it.</p>
+  <p><b>How it's caught:</b> when something small that looks like a close button leads to another site within a second and a half, the trip is blocked and the ad is hidden, which is what you wanted in the first place. Full guide: <a href="/guide/en/fake-close-button/">fake close buttons on iPhone</a>.</p>
+</div>
+
+<h2 id="t10">10. Ad tab riding a real link</h2>
+<figure><img src="/img/tricks/link-plus-tab.svg" width="640" height="300" alt="Diagram: the video you chose opens normally, and an extra tab opens on a click tracker that forwards to a shop" loading="lazy"><figcaption>Your link works, which makes the extra tab easy to miss.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> you tap a video thumbnail and it opens as expected. At the same moment, an ad tracker opens in a new tab and forwards to a shopping site. We found this in a log on November 24: the ad tab opened 0.2 seconds after a perfectly normal tap.</p>
+  <p><b>What you can do:</b> check your tab count after tapping on sites like this, and close the extra.</p>
+  <p><b>How it's caught:</b> a new tab that opens right after you tap a link is compared with where that link points. If it goes somewhere else, it's closed. Before this, we let any tab through as long as you'd tapped a real link.</p>
+</div>
+
+<h2 id="t11">11. Same-site tracker tab</h2>
+<figure><img src="/img/tricks/same-site-tab.svg" width="640" height="300" alt="Diagram: an extra tab opens on ads.video-site.example and redirects to a casino 2.4 seconds later" loading="lazy"><figcaption>The address looks like the same site for the first two seconds.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> a variation of trick 10. The extra tab opens on a subdomain of the site you're on, so it passes every same-site check. That address is an ad click tracker, and 2.4 seconds later it sent the tab to a casino site. Found in a log the same day as trick 10.</p>
+  <p><b>What you can do:</b> the same as trick 10.</p>
+  <p><b>How it's caught:</b> if your link opened in the current tab but a new tab opened alongside it, that tab wasn't something you asked for. It's watched for a few seconds and closed if it moves to another site.</p>
+</div>
+
+<h2 id="t12">12. Link filled in after the tap</h2>
+<figure><img src="/img/tricks/rewritten-after-tap.svg" width="640" height="300" alt="Diagram: an invisible full-screen frame holds a link to # that becomes a chat site address during the tap" loading="lazy"><figcaption>At the moment of the tap the link goes nowhere. By the time it opens, it goes to an ad.</figcaption></figure>
+<div class="card">
+  <p><b>What happens:</b> an invisible frame covers the screen. Inside it is a link that opens in a new tab but points to <code>#</code>, the page itself. While your tap is being handled, the ad script fills in the real address. Anything that checks the link at the very start of the tap sees a harmless link to the same page.</p>
+  <p><b>How we found it:</b> our weekly watch on November 30. The same site got through three times out of three.</p>
+  <p><b>How it's caught:</b> for links that open a new tab, the address is checked a second time after the page's own scripts have run. If it changed to another site, the tab doesn't open.</p>
+</div>
+
+<h2>The pattern behind all 12</h2>
+<p>Every trick abuses the same gap: Safari treats "something happened right after a tap" as "the person asked for it". So the useful question isn't which trick a page is using. It's whether <b>the thing you tapped</b> promised what happened next. A video's Play button doesn't promise a new tab. A link to episode 2 doesn't promise a casino. A ✕ doesn't promise anything except closing. PopupBlock now decides this way: what you tapped is allowed to do what it says, and other new windows and tab moves are stopped, whatever trick produced them. That's also why most new tricks we find are already blocked by the time we write a test for them.</p>
+
+<h2>What Safari's own settings can and can't do</h2>
+<div class="card"><ul>
+  <li><b>Block Pop-ups</b> (Settings › Apps › Safari) stops windows opened with no tap. Keep it on. It doesn't stop any of the 12 tricks above.</li>
+  <li><b>Content blockers</b> hide banners and block known ad servers. That makes these tricks happen less often, but a blocker based on lists can't react to what a page does when you tap. See <a href="/guide/en/adblocker-not-working/">why ad blockers miss new-tab ads</a>.</li>
+  <li><b>Fraudulent Website Warning</b> warns about known scam pages after you land on them.</li>
+</ul></div>
+
+<h2>Try it yourself</h2>
+<figure><img class="shot" src="/img/demo-en.jpg" width="472" height="920" alt="Screenshot of the PopupBlock demo page on iPhone, with Run buttons for pop-ups, tab swaps, pages that jump to ads and fake close buttons" loading="lazy"><figcaption>The demo page reproduces tricks 1, 3, 4, 5, 8 and 9. The "ad" is example.com.</figcaption></figure>
+<p>Open the <a href="/demo.html">demo page</a> in Safari on your iPhone and tap Run. With no blocker, you'll see each trick get through. It's the same page our weekly watch uses as its baseline.</p>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">A Safari extension that stops pop-ups you never tapped and tabs hijacked behind your back. Links you actually tap, sign-in and payment windows still open. Collects no data.</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=guide-en-safari-popup-tricks&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="48"></a></p>
+  <p class="cta-sub"><a href="/demo.html">Try it on the demo page →</a></p>
+</div>
+
+
+<p>Free version: tricks 1, 2, 6, 10, 11 and 12, and the pop-up part of trick 5. Pro adds 3, 4, 5, 7, 8 and 9, with a 7-day free trial.</p>
+
+<h2>Questions</h2>
+<div class="card">
+  <div class="qa"><p class="q">Why do pop-ups still open in Safari when Block Pop-ups is on?</p><p class="a">Block Pop-ups only stops windows that open without a tap. Ad scripts open their windows at the moment you tap, or move your current tab instead of opening a new one, so Safari treats them as something you asked for.</p></div>
+  <div class="qa"><p class="q">What is a tab-under ad?</p><p class="a">The page opens a copy of itself in a new tab and sends your original tab to an ad. You keep reading in the new tab and find the ad later. Close the old tab rather than going back in it.</p></div>
+  <div class="qa"><p class="q">Can an ad blocker stop these tricks?</p><p class="a">Partly. List-based ad blockers block known ad servers, so some tricks happen less often. Tricks that use the site's own address or act at the moment of your tap need an extension that watches what each tap leads to.</p></div>
+  <div class="qa"><p class="q">Is my iPhone infected if Safari keeps opening ads?</p><p class="a">Usually not. If it only happens on certain sites, it's those sites' ad scripts. If it happens on every site, check Settings › General › VPN &amp; Device Management for a profile you don't recognize.</p></div>
+</div>
+
+<h2>More guides</h2>
+<div class="card">
+  <p><a href="/guide/en/redirect-ads/">How to Stop Redirects in Safari on iPhone (Redirect Ads)</a></p>
+  <p><a href="/guide/en/popup-blocker-not-working/">Safari Pop-up Blocker Not Working on iPhone? Why Ads Still Get Through</a></p>
+  <p><a href="/guide/en/allow-popups/">How to Unblock Pop-ups on Safari (iPhone, iPad and Mac)</a></p>
+  <p><a href="/guide/en/best-popup-blocker-iphone/">Best Popup Blocker for iPhone (2026): What Each Option Actually Stops</a></p>
+</div>
+
+  </article>
+  <p class="copy"><a href="/en/">PopupBlock</a> · <a href="/guide/">Help</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/en/about/">About</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>

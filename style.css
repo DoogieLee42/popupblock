@@ -87,3 +87,11 @@ html[lang="ko"] a[lang-only="ko"], html[lang="en"] a[lang-only="en"] { display: 
 html[lang="ja"] body { word-break: normal; line-break: strict; }
 .h1-sub { display: block; font-size: 17px; font-weight: 600; letter-spacing: 0; color: var(--blue); margin-top: 4px; }
 .prose { line-height: 1.6; margin: 0 0 12px; }
+figure { margin: 16px 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 14px; }
+figure img.shot { max-width: 300px; margin: 0 auto; border: .5px solid var(--separator); }
+figcaption { font-size: 13px; color: var(--secondary); margin: 6px 16px 0; }
+table.tricks { width: 100%; border-collapse: collapse; font-size: 14px; }
+table.tricks th, table.tricks td { text-align: left; padding: 8px 6px; border-top: .5px solid var(--separator); vertical-align: top; }
+table.tricks th { color: var(--secondary); font-weight: 400; border-top: 0; }
+table.tricks td:first-child, table.tricks th:first-child { white-space: nowrap; width: 1.6em; }
