@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>About PopupBlock and its developer</title>
+<meta name="description" content="PopupBlock is built by Doogie Lee, an independent iOS developer. How the guides on this site are researched, how the app is tested against real pop-up ads, and how to reach me.">
+<link rel="canonical" href="https://getpopupblock.app/en/about/">
+<link rel="alternate" hreflang="en" href="https://getpopupblock.app/en/about/">
+<link rel="alternate" hreflang="ko" href="https://getpopupblock.app/about/">
+<link rel="alternate" hreflang="x-default" href="https://getpopupblock.app/en/about/">
+<meta property="og:type" content="profile">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="About PopupBlock and its developer">
+<meta property="og:description" content="PopupBlock is built by Doogie Lee, an independent iOS developer. How the guides on this site are researched, how the app is tested against real pop-up ads, and how to reach me.">
+<meta property="og:url" content="https://getpopupblock.app/en/about/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=about">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfilePage", "url": "https://getpopupblock.app/en/about/", "inLanguage": "en", "dateModified": "2026-12-04", "mainEntity": {"@type": "Person", "name": "Doogie Lee", "url": "https://getpopupblock.app/en/about/", "jobTitle": "iOS developer", "email": "support@getpopupblock.app", "knowsAbout": ["Safari web extensions", "pop-up ads", "redirect ads", "tab-under", "WebKit"]}}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/en/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">Help</a></nav>
+  <article>
+<h1>About PopupBlock and its developer</h1>
+<p class="intro">I'm Doogie Lee, the independent developer behind PopupBlock. I write every guide on this site myself, based on ad tricks I reproduce and test, not on what other sites say.</p>
+
+<h2>Why PopupBlock exists</h2>
+<p>Tap play on a free video or comic site and a new tab opens with an ad. Safari's Block Pop-ups setting lets it through, because the tab opens right after your tap, exactly like a real link. Banner ad blockers miss it too, because these sites keep changing ad addresses. PopupBlock checks the moment you tap: did you really tap a link, and does the page that opens match it?</p>
+
+<h2>How I test</h2>
+<div class="card"><ul>
+  <li><b>Real ad-heavy sites, every week.</b> A tool I built opens sites known for aggressive pop-up ads in the same engine Safari uses, taps the player, the page and the close buttons like a person would, and records every window and redirect, with and without PopupBlock.</li>
+  <li><b>A catalog of tricks.</b> Every way I've seen an ad get past Safari is written down with a reproducible test page. There are 12 so far, from invisible overlays and tab-unders to links that change their address after you tap.</li>
+  <li><b>Automated tests before every release.</b> Over 100 automated tests run the real extension code, the page-level ones in WebKit (the engine inside Safari), and check that each trick is blocked and that normal links, sign-in and payment windows still open.</li>
+  <li><b>Reports from users.</b> When an ad gets through, the app can send a report with the site's domain, and that becomes the next test.</li>
+</ul></div>
+<p>You can try the tricks yourself on the <a href="/demo.html">demo page</a>.</p>
+
+<h2>What I don't do</h2>
+<p>PopupBlock collects no personal data and has no analytics inside the app. The guides don't name the sites I test, and they never tell you to install anything other than what solves the problem; most start with free settings you can change yourself. Details: <a href="/privacy.html">Privacy Policy</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions, corrections or a site that still gets through: <a href="mailto:support@getpopupblock.app">support@getpopupblock.app</a>.</p>
+
+<h2>Start here</h2>
+<div class="card">
+  <p><a href="/guide/en/new-tab-ads/">Safari keeps opening new tabs on iPhone? How to stop it</a></p>
+  <p><a href="/guide/en/allow-popups/">How to unblock pop-ups on Safari</a></p>
+  <p><a href="/guide/en/best-popup-blocker-iphone/">Choosing a pop-up blocker for iPhone</a></p>
+</div>
+
+  </article>
+  <p class="copy"><a href="/en/">PopupBlock</a> · <a href="/guide/">Help</a> · <a href="/privacy.html">Privacy Policy</a> · <a href="/en/about/">About</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>
