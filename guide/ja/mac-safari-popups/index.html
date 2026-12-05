@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）</title>
+<meta name="description" content="MacのSafariでポップアップがブロックされたときに、そのウインドウを1回だけ開く方法、特定のサイトだけ許可する方法、すべてのサイトの初期設定を変える方法と、設定しても開かないときの確認点。">
+<link rel="canonical" href="https://getpopupblock.app/guide/ja/mac-safari-popups/">
+<link rel="alternate" hreflang="en" href="https://getpopupblock.app/guide/en/mac-safari-popups/">
+<link rel="alternate" hreflang="ja" href="https://getpopupblock.app/guide/ja/mac-safari-popups/">
+<link rel="alternate" hreflang="x-default" href="https://getpopupblock.app/guide/en/mac-safari-popups/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）">
+<meta property="og:description" content="MacのSafariでポップアップがブロックされたときに、そのウインドウを1回だけ開く方法、特定のサイトだけ許可する方法、すべてのサイトの初期設定を変える方法と、設定しても開かないときの確認点。">
+<meta property="og:url" content="https://getpopupblock.app/guide/ja/mac-safari-popups/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=guide-banner-ja-mac-safari-popups">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）", "description": "MacのSafariでポップアップがブロックされたときに、そのウインドウを1回だけ開く方法、特定のサイトだけ許可する方法、すべてのサイトの初期設定を変える方法と、設定しても開かないときの確認点。", "inLanguage": "ja", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://getpopupblock.app/guide/ja/mac-safari-popups/", "image": "https://getpopupblock.app/icon.png", "author": {"@type": "Person", "name": "Doogie Lee", "url": "https://getpopupblock.app/en/about/"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "ヘルプ", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）", "item": "https://getpopupblock.app/guide/ja/mac-safari-popups/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Macで「ポップアップウインドウがブロックされました」と出るのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "サイトが新しいウインドウを開こうとし、そのサイトのポップアップ設定が「ブロックして通知」になっているためです。アドレスバー右のアイコンをクリックすると1回だけ開けます。いつも開くなら、Safari › 設定 › Webサイト › ポップアップウインドウでそのサイトを「許可」にします。"}}, {"@type": "Question", "name": "MacのSafariでポップアップブロックを解除するには？", "acceptedAnswer": {"@type": "Answer", "text": "Safari › 設定 › Webサイト › ポップアップウインドウで、サイトの横を「許可」にします。設定していないすべてのサイトを変えるなら、下の「ほかのWebサイトを訪問時」を使います。"}}, {"@type": "Question", "name": "ポップアップを許可しても安全ですか？", "acceptedAnswer": {"@type": "Answer", "text": "銀行やログインページなど信頼できるサイトなら問題ありません。初期設定は「ブロックして通知」のままにしておけば、ほかのサイトが勝手にウインドウを開くことはありません。"}}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/ja/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">ヘルプ</a></nav>
+  <article>
+<p class="meta">ヘルプ · 2026-12-05 · 執筆: <a href="/en/about/">Doogie Lee</a>（PopupBlock 開発者）</p>
+<h1>Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）</h1>
+<p class="intro">MacのSafariでは、ポップアップをサイトごとに決められます。ブロックを全部オフにしなくても、必要なウインドウや必要なサイトだけを1分ほどで通せます。</p>
+
+<h2>今ブロックされたウインドウを開く</h2>
+<div class="card"><ol>
+  <li><span>アドレスバーの右側を見ます。そのサイトが<b>ブロックして通知</b>に設定されていると、Safariがポップアップを止めたときに小さなアイコンが出ます。</span></li>
+  <li><span>アイコンをクリックすると、ブロックされたウインドウが開きます。</span></li>
+  <li><span>アイコンが出ない場合、そのサイトは何も知らせずに止める<b>ブロック</b>になっています。下の手順で「ブロックして通知」か「許可」に変えてから、もう一度ボタンを押してください。</span></li>
+</ol></div>
+
+<h2>特定のサイトだけポップアップを許可する</h2>
+<div class="card"><ol>
+  <li><span>そのWebサイトをSafariで開きます。</span></li>
+  <li><span><b>Safari › 設定</b>（または <b>⌘,</b>）を選び、<b>Webサイト</b>タブをクリックします。</span></li>
+  <li><span>サイドバーの<b>ポップアップウインドウ</b>を選びます。</span></li>
+  <li><span>「現在開いているWebサイト」の中から目的のサイトを探し、<b>許可</b>にします。</span></li>
+</ol></div>
+<p>設定はそのサイトに保存されます。タブを閉じると「設定済みのWebサイト」の一覧に移り、あとからそこで変更や削除ができます。</p>
+
+<h2>ほかのすべてのサイトの初期設定を変える</h2>
+<p>同じポップアップウインドウの画面の下にある「ほかのWebサイトを訪問時」で、設定していないサイトでの動作を決めます。おすすめは<b>ブロックして通知</b>です。不要なポップアップは閉じたまま、必要なものはクリック一つで開けます。</p>
+
+<h2>設定しても開かないとき</h2>
+<div class="card"><ul>
+  <li><b>一覧のサイトが違う。</b>ログインや決済のウインドウは、今のページとは別のドメイン（銀行の認証用ドメインなど）から開くことがよくあります。開始したサイトを許可し、ウインドウが別のドメインから来るなら、一覧に出てきたときにそちらも許可します。</li>
+  <li><b>機能拡張が止めている。</b>コンテンツブロッカーやポップアップを止める機能拡張は、Safariの設定とは別に動きます。Safari › 設定 › 機能拡張を確認するか、機能拡張の中でそのサイトを許可します。</li>
+  <li><b>スクリーンタイムの制限。</b>「コンテンツとプライバシーの制限」がオンだと、Safariの設定に関係なく一部のWebコンテンツがブロックされることがあります。</li>
+  <li><b>ページを再読み込みする。</b>設定の変更は、新しく読み込んだページから反映されます。</li>
+</ul></div>
+
+<h2>iPhoneとiPadでは違います</h2>
+<p>iPhoneとiPadのSafariには、すべてのサイト共通のオン・オフしかなく、サイトごとの設定はありません。詳しくは<a href="/guide/ja/allow-popups/">Safariでポップアップを許可する方法（iPhone・iPad・Mac）</a>をご覧ください。逆に、許可していないのに広告が開いてしまう場合は<a href="/guide/ja/safari-popup-tricks/">ポップアップブロックをすり抜ける12の手口</a>が参考になります。</p>
+
+<h2>よくある質問</h2>
+<div class="card">
+  <div class="qa"><p class="q">Macで「ポップアップウインドウがブロックされました」と出るのはなぜですか？</p><p class="a">サイトが新しいウインドウを開こうとし、そのサイトのポップアップ設定が「ブロックして通知」になっているためです。アドレスバー右のアイコンをクリックすると1回だけ開けます。いつも開くなら、Safari › 設定 › Webサイト › ポップアップウインドウでそのサイトを「許可」にします。</p></div>
+  <div class="qa"><p class="q">MacのSafariでポップアップブロックを解除するには？</p><p class="a">Safari › 設定 › Webサイト › ポップアップウインドウで、サイトの横を「許可」にします。設定していないすべてのサイトを変えるなら、下の「ほかのWebサイトを訪問時」を使います。</p></div>
+  <div class="qa"><p class="q">ポップアップを許可しても安全ですか？</p><p class="a">銀行やログインページなど信頼できるサイトなら問題ありません。初期設定は「ブロックして通知」のままにしておけば、ほかのサイトが勝手にウインドウを開くことはありません。</p></div>
+</div>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">タップしていない広告ウインドウやタブのすり替えをSafariで止める機能拡張です。自分でタップしたリンクやログイン・決済のウインドウはそのまま開きます。個人情報は収集しません。</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=guide-ja-mac-safari-popups&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Storeからダウンロード" height="48"></a></p>
+  <p class="cta-sub"><a href="/demo.html">デモページで実際に試す →</a></p>
+</div>
+
+
+  </article>
+  <p class="copy"><a href="/ja/">PopupBlock</a> · <a href="/guide/">ヘルプ</a> · <a href="/privacy.html">プライバシーポリシー</a> · <a href="/en/about/">About</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>

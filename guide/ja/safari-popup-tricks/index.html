@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）</title>
+<meta name="description" content="ポップアップブロックをオンにしても、広告の新しいタブやリダイレクトが止まらない理由。広告の多いサイトを毎週テストして見つけた12の手口を、図・自分でできる対処・止め方とあわせて解説します。">
+<link rel="canonical" href="https://getpopupblock.app/guide/ja/safari-popup-tricks/">
+<link rel="alternate" hreflang="en" href="https://getpopupblock.app/guide/en/safari-popup-tricks/">
+<link rel="alternate" hreflang="ja" href="https://getpopupblock.app/guide/ja/safari-popup-tricks/">
+<link rel="alternate" hreflang="x-default" href="https://getpopupblock.app/guide/en/safari-popup-tricks/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）">
+<meta property="og:description" content="ポップアップブロックをオンにしても、広告の新しいタブやリダイレクトが止まらない理由。広告の多いサイトを毎週テストして見つけた12の手口を、図・自分でできる対処・止め方とあわせて解説します。">
+<meta property="og:url" content="https://getpopupblock.app/guide/ja/safari-popup-tricks/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-ja.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=guide-banner-ja-safari-popup-tricks">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）", "description": "ポップアップブロックをオンにしても、広告の新しいタブやリダイレクトが止まらない理由。広告の多いサイトを毎週テストして見つけた12の手口を、図・自分でできる対処・止め方とあわせて解説します。", "inLanguage": "ja", "datePublished": "2026-12-05", "dateModified": "2026-12-05", "mainEntityOfPage": "https://getpopupblock.app/guide/ja/safari-popup-tricks/", "image": ["https://getpopupblock.app/img/tricks/ja/tap-popup.svg", "https://getpopupblock.app/img/tricks/ja/blank-window.svg", "https://getpopupblock.app/img/tricks/ja/wrapped.svg", "https://getpopupblock.app/img/tricks/ja/tab-under.svg", "https://getpopupblock.app/img/tricks/ja/reload.svg", "https://getpopupblock.app/img/tricks/ja/overlay.svg", "https://getpopupblock.app/img/tricks/ja/swapped-link.svg", "https://getpopupblock.app/img/tricks/ja/landing-hijack.svg", "https://getpopupblock.app/img/tricks/ja/fake-close.svg", "https://getpopupblock.app/img/tricks/ja/link-plus-tab.svg", "https://getpopupblock.app/img/tricks/ja/same-site-tab.svg", "https://getpopupblock.app/img/tricks/ja/rewritten-after-tap.svg"], "author": {"@type": "Person", "name": "Doogie Lee", "url": "https://getpopupblock.app/en/about/"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "ヘルプ", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）", "item": "https://getpopupblock.app/guide/ja/safari-popup-tricks/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "ポップアップブロックをオンにしているのに、Safariで広告が開くのはなぜですか？", "acceptedAnswer": {"@type": "Answer", "text": "ポップアップブロックが止めるのは、タップなしで開くウインドウだけです。広告スクリプトはタップした瞬間にウインドウを開くか、新しいウインドウの代わりに今のタブを移動させるので、Safariはあなたが望んだ動作として扱います。"}}, {"@type": "Question", "name": "タブアンダー広告とは何ですか？", "acceptedAnswer": {"@type": "Answer", "text": "ページが自分の複製を新しいタブで開き、元のタブを広告へ移動させる手口です。新しいタブで読み続け、あとで広告に気づきます。元のタブで「戻る」を押すより、そのタブを閉じるほうが確実です。"}}, {"@type": "Question", "name": "広告ブロッカーでこれらの手口は止められますか？", "acceptedAnswer": {"@type": "Answer", "text": "一部だけです。一覧で判断する広告ブロッカーは既知の広告サーバーを止めるので、手口が起きる回数は減ります。サイト自身のアドレスを使う手口や、タップした瞬間に動く手口には、タップの結果を見張る機能拡張が必要です。"}}, {"@type": "Question", "name": "Safariで広告が勝手に開くのは、iPhoneがウイルスに感染したからですか？", "acceptedAnswer": {"@type": "Answer", "text": "たいていは違います。特定のサイトでだけ起きるなら、そのサイトの広告スクリプトです。どのサイトでも起きるなら、設定 › 一般 › VPNとデバイス管理に、見覚えのないプロファイルがないか確認してください。"}}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/ja/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">ヘルプ</a></nav>
+  <article>
+<p class="meta">ヘルプ · 2026-12-05 · 執筆: <a href="/en/about/">Doogie Lee</a>（PopupBlock 開発者）</p>
+<h1>Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）</h1>
+<p class="intro"><b>結論から言うと：</b>Safariの「ポップアップブロック」が止めるのは、<b>タップしていないのに</b>開くウインドウだけです。広告スクリプトはタップした瞬間を狙ったり、新しいウインドウを開く代わりに今見ているタブそのものを移動させたりして、これをすり抜けます。私たちはSafari用のポップアップブロッカーを作っていて、広告の多いサイトを数週間テストするなかで12の手口を記録しました。それぞれの手口がiPhoneでどう見えるのか、どうすれば止められるのかをまとめます。</p>
+
+<h2>どうやって見つけたか</h2>
+<div class="card">
+  <p><b>実際のサイトを毎週チェック。</b>広告の多いサイト（主に無料の動画サイト）を、iPhoneのSafariと同じエンジンであるWebKitで、Cookieのない初めての訪問者として毎週開いています。人がよくタップする場所、つまり動画プレーヤー、画面の中央、記事へのリンク、閉じるボタンに見えるものを押し、保護なしで1回、拡張機能ありで1回開いて、外に漏れた新しいタブとリダイレクトをすべて記録します。</p>
+  <p><b>実際の利用からの報告。</b>PopupBlockには任意でオンにできる診断記録があります。広告がすり抜けたとき、どのページが何を開いたか、タップから何秒後か、Safariがそれを「ユーザーの操作」と判定したかが残ります。下の手口のいくつかは、この記録から日付つきで見つかったものです。</p>
+  <p><b>すべての手口をテストに。</b>見つけた手口は自動テストとして再現し、リリースのたびに実行しています。安全に試せるものは<a href="/demo.html">公開デモページ</a>に置いています。</p>
+  <p>サイト名は出しません。ドメインを頻繁に変えるうえ、人に勧められないサイトも多いためです。図のアドレスは架空の <code>.example</code> です。</p>
+</div>
+
+<h2>12の手口の一覧</h2>
+<div class="card">
+<table class="tricks">
+  <tr><th>#</th><th>手口</th><th>あなたが気づくこと</th></tr>
+  <tr><td>1</td><td><a href="#t1">タップでポップアップ</a></td><td>どこかを押すと広告の新しいタブ</td></tr>
+  <tr><td>2</td><td><a href="#t2">空のタブをあとで書き換え</a></td><td>空のタブが広告に変わる</td></tr>
+  <tr><td>3</td><td><a href="#t3">自サイトのアドレスに偽装</a></td><td>同じサイトのタブが広告へ転送</td></tr>
+  <tr><td>4</td><td><a href="#t4">タブアンダー</a></td><td>新しいタブに元のページ、元のタブは広告</td></tr>
+  <tr><td>5</td><td><a href="#t5">ブロック後の再読み込み</a></td><td>動画が最初に戻る</td></tr>
+  <tr><td>6</td><td><a href="#t6">見えないリンクの層</a></td><td>再生を押すと広告</td></tr>
+  <tr><td>7</td><td><a href="#t7">すり替わるリンク</a></td><td>普通のリンクが別の場所へ</td></tr>
+  <tr><td>8</td><td><a href="#t8">着地後の乗っ取り</a></td><td>検索から開いたページが勝手に広告へ</td></tr>
+  <tr><td>9</td><td><a href="#t9">偽の閉じるボタン</a></td><td>✕を押すと広告が開く</td></tr>
+  <tr><td>10</td><td><a href="#t10">リンクに便乗する広告タブ</a></td><td>正しいページと一緒に広告タブ</td></tr>
+  <tr><td>11</td><td><a href="#t11">同じサイトに見える追跡タブ</a></td><td>同じサイトの別タブがカジノへ</td></tr>
+  <tr><td>12</td><td><a href="#t12">タップ後に書き換わるリンク</a></td><td>空のリンクが新しいタブで広告に</td></tr>
+</table>
+</div>
+
+<h2 id="t1">1. タップでポップアップ</h2>
+<figure><img src="/img/tricks/ja/tap-popup.svg" width="640" height="300" alt="図：動画サイトで再生をタップすると、広告ネットワークの新しいタブが開く" loading="lazy"><figcaption>動画のためのタップで、広告のタブも開きます。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>ページのどこかを最初にタップすると、スクリプトが新しいタブで広告を開きます。タップ直後に開くウインドウは、ログインボタンや「新しいタブで開く」と見分けがつかないため、Safariは通してしまいます。</p>
+  <p><b>自分でできること：</b>広告タブの中は何も押さずに閉じます。こうしたスクリプトの多くは1ページにつき1回しか動かないので、もう一度動画をタップすると再生されることがよくあります。</p>
+  <p><b>止め方：</b>拡張機能が新しいウインドウの行き先を確認し、今いるサイトと違えば開きません。実際に分かったこととして、ポップアップが「ブロックされた」と伝わると再生を拒む動画サイトがあるため、エラーではなく偽のウインドウを返しています。</p>
+</div>
+
+<h2 id="t2">2. 空のタブをあとで書き換え</h2>
+<figure><img src="/img/tricks/ja/blank-window.svg" width="640" height="300" alt="図：about:blankの空のタブが開き、あとからスクリプトがカジノサイトへ移動させる" loading="lazy"><figcaption>開いた瞬間は空なので、アドレスを見ても止める理由がありません。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>スクリプトが空のタブ（<code>about:blank</code>）を開き、少し後で本当の行き先を設定します。開いた瞬間のアドレスしか見ないブロッカーには、無害な空ページに見えます。</p>
+  <p><b>自分でできること：</b>1と同じです。そのタブを閉じて元のタブに戻ります。</p>
+  <p><b>止め方：</b>ページが開いた空のウインドウも見張り、スクリプトがアドレスを入れた時点で、通常のポップアップと同じように確認します。</p>
+</div>
+
+<h2 id="t3">3. 自サイトのアドレスに偽装</h2>
+<figure><img src="/img/tricks/ja/wrapped.svg" width="640" height="300" alt="図：サイト自身の /out?u= アドレスで新しいタブが開き、広告へ転送される" loading="lazy"><figcaption>新しいタブはサイト自身のアドレスで始まり、そこから転送されます。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>広告を直接開く代わりに、<code>video-site.example/out?u=…</code> のように広告のアドレスを中に入れた自サイトのアドレスを開きます。「別のサイトか」だけを見る仕組みには同じサイトに見えます。そのページが広告へ転送します。</p>
+  <p><b>自分でできること：</b>アドレスバーを見てください。頼んでいないタブが今のサイトのアドレスで始まり、1秒後に変わるなら、この手口です。</p>
+  <p><b>止め方：</b>拡張機能がアドレスの中身を取り出し（URLエンコードやbase64で隠したものも含む）、本当の行き先が別のサイトならブロックします。</p>
+</div>
+
+<h2 id="t4">4. タブアンダー</h2>
+<figure><img src="/img/tricks/ja/tab-under.svg" width="640" height="300" alt="図：新しいタブに今のページの複製が開き、元のタブは広告へ移動する" loading="lazy"><figcaption>新しいタブで見続けているあいだに、元のタブに広告が待っています。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>ページが自分の複製を新しいタブで開き（Safariはそれを前面に出します）、元のタブを広告へ移動させます。あとでタブを切り替えるまで気づきません。「Safari 新規タブ 勝手に開く」と検索する人のいちばん多い原因です。</p>
+  <p><b>iPhone特有の点：</b>私たちの記録では、iOSのSafariはタップから約1秒以内にスクリプトが始めた移動を「ユーザーの操作」として扱いました。自分でリンクを押したときと同じ扱いです。そのため「誰も頼んでいない移動だけ止める」では足りません。</p>
+  <p><b>自分でできること：</b>ページが開いた新しいタブを使い続け、元のタブは閉じます。元のタブで「戻る」を押しても、また転送されることが多いです。</p>
+  <p><b>止め方：</b>ページが自分の複製を開いたあとは、本物のリンクを押した場合を除き、元のタブが別のサイトへ移動するのを始まる前に取り消します。その後、自サイトの中継アドレスを経由して元のタブを送るサイトも見つかったので、それも止めています。</p>
+</div>
+<p>詳しくは：<a href="/guide/ja/new-tab-ads/">Safariで広告の新しいタブが勝手に開く原因と止め方</a></p>
+
+<h2 id="t5">5. ブロック後の再読み込み</h2>
+<figure><img src="/img/tricks/ja/reload.svg" width="640" height="300" alt="図：広告ウインドウがブロックされるとページが再読み込みされ、動画が12:40から0:00に戻る" loading="lazy"><figcaption>ポップアップを止められたページが、動画を最初に戻して仕返しします。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>広告ウインドウが開けないと、ページが自分で再読み込みします。動画は最初に戻り、ブロッカーをオフにさせようとします。</p>
+  <p><b>自分でできること：</b>あまりありません。サイトの狙いはブロッカーをオフにさせることです。別の場所で同じ動画を探すのがもう一つの選択肢です。</p>
+  <p><b>止め方：</b>ポップアップをブロックしてから数秒以内の再読み込みを、起きる前に取り消します。</p>
+</div>
+
+<h2 id="t6">6. 見えないリンクの層</h2>
+<figure><img src="/img/tricks/ja/overlay.svg" width="640" height="300" alt="図：透明なリンクがページ全体を覆い、再生をタップすると広告が開く" loading="lazy"><figcaption>赤い点線の枠が、見えないリンクです。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>透明なリンクがページ全体に重ねてあります。再生を押したつもりが、広告を押しています。本物のリンクを本当にタップしているので、Safariには止める理由がありません。</p>
+  <p><b>自分でできること：</b>広告タブの中は何も押さずに閉じ、もう一度試します。</p>
+  <p><b>止め方：</b>大きく、ページの上に浮いていて、透明か中身のないリンクを「層」とみなします。タップを取り消して層を取り除くので、次のタップは本来押したかった場所に届きます。</p>
+</div>
+
+<h2 id="t7">7. すり替わるリンク</h2>
+<figure><img src="/img/tricks/ja/swapped-link.svg" width="640" height="300" alt="図：同じサイトの次の話へのリンクが、タップした瞬間に広告のアドレスに変わる" loading="lazy"><figcaption>触れるまでは、第2話へのリンクでした。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>普通のリンクが、タップした瞬間にアドレスを変えます。または指の下に新しいリンクが差し込まれます。</p>
+  <p><b>自分でできること：</b>リンクを長押しして行き先を確認し、プレビューから開きます。</p>
+  <p><b>止め方：</b>タップの1秒足らず前にリンクが作られたり、別のサイトに向け直されたりしていたら、そのタップを取り消します。検索エンジンが計測のためにリンクを書き換える場合は、行き先が変わらないので止めません。</p>
+</div>
+
+<h2 id="t8">8. 着地後の乗っ取り</h2>
+<figure><img src="/img/tricks/ja/landing-hijack.svg" width="640" height="300" alt="図：検索結果から開いたページが、タップなしで1〜2秒後に広告になる" loading="lazy"><figcaption>タップはしていません。たいてい、初めての訪問や検索から来たときだけ起きます。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>Googleの検索結果から開いて読み始めると、1秒後にページが広告に変わります。届いた記録の一つでは、ページは到着の1.2秒後に移動し、さらに0.7秒後にもう一度移動しました。初めての訪問や検索から来たときにだけ起きることがほとんどです。</p>
+  <p><b>自分でできること：</b>戻って、もう一度検索結果から開きます。何度も起きるなら、そのサイトは避けたほうが無難です。</p>
+  <p><b>止め方：</b>ページの読み込みが終わり、実際の内容があるのに、誰もタップしていない別サイトへの移動を取り消します。最初の版は読み込み後の一定時間だけを見ていて0.7秒の移動を見逃したため、今は時間ではなくページの状態で判断しています。短縮URLや「移動中…」のページは、読み込み中に移動するか内容がないので、今までどおり動きます。</p>
+</div>
+
+<h2 id="t9">9. 偽の閉じるボタン</h2>
+<figure><img src="/img/tricks/ja/fake-close.svg" width="640" height="300" alt="図：セールのバナーの閉じるボタンを押すと、通販サイトが開く" loading="lazy"><figcaption>✕も広告の一部です。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>バナーの✕が広告のリンクの中にあるか、✕を押すと広告を開くスクリプトが動きます。閉じようとしたのに、逆の結果になります。</p>
+  <p><b>自分でできること：</b>閉じずに、バナーが見えなくなるまでスクロールします。</p>
+  <p><b>止め方：</b>閉じるボタンに見える小さな要素を押して1.5秒以内に別のサイトへ向かったら、その移動を止め、広告を隠します。そもそもしたかったのはそれだからです。詳しくは：<a href="/guide/ja/fake-close-button/">広告の×ボタンを押すと開く？偽の閉じるボタンの正体</a></p>
+</div>
+
+<h2 id="t10">10. リンクに便乗する広告タブ</h2>
+<figure><img src="/img/tricks/ja/link-plus-tab.svg" width="640" height="300" alt="図：選んだ動画は普通に開き、同時に通販サイトへ転送する追跡タブが開く" loading="lazy"><figcaption>リンク自体は正しく動くので、余分なタブを見落としがちです。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>動画のサムネイルを押すと、ちゃんとその動画が開きます。同時に広告の追跡アドレスが新しいタブで開き、通販サイトへ転送されます。11月24日の記録で見つけました。ごく普通のタップから0.2秒後に広告タブが開いていました。</p>
+  <p><b>自分でできること：</b>こうしたサイトでは、タップのあとにタブの数を確認し、余分なものを閉じます。</p>
+  <p><b>止め方：</b>リンクを押した直後に開いた新しいタブを、そのリンクの行き先と比べます。違う場所なら閉じます。以前は本物のリンクを押していれば、どんなタブも通していました。</p>
+</div>
+
+<h2 id="t11">11. 同じサイトに見える追跡タブ</h2>
+<figure><img src="/img/tricks/ja/same-site-tab.svg" width="640" height="300" alt="図：ads.video-site.example で開いた別タブが、2.4秒後にカジノサイトへ転送される" loading="lazy"><figcaption>最初の2秒ほどは、同じサイトのアドレスに見えます。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>10の変形です。別タブが今のサイトのサブドメインで開くので、「同じサイトか」の確認はすべて通ります。そのアドレスは広告のクリック追跡で、2.4秒後にタブをカジノサイトへ送りました。10と同じ日の記録で見つかりました。</p>
+  <p><b>自分でできること：</b>10と同じです。</p>
+  <p><b>止め方：</b>押したリンクは今のタブで開いたのに、新しいタブも一緒に開いたなら、そのタブはあなたが頼んだものではありません。数秒間見張り、別のサイトへ移動したら閉じます。</p>
+</div>
+
+<h2 id="t12">12. タップ後に書き換わるリンク</h2>
+<figure><img src="/img/tricks/ja/rewritten-after-tap.svg" width="640" height="300" alt="図：全画面の見えない枠の中にある行き先「#」のリンクが、タップ中にチャットサイトのアドレスに変わる" loading="lazy"><figcaption>タップした瞬間はどこにも行かないリンク。開くときには広告に変わっています。</figcaption></figure>
+<div class="card">
+  <p><b>何が起きるか：</b>見えない枠が画面全体を覆い、その中に新しいタブで開くリンクがあります。ただし行き先は <code>#</code>、つまり同じページです。タップを処理しているあいだに、広告スクリプトが本当のアドレスを書き込みます。タップの最初にリンクを確認する仕組みには、同じページへの無害なリンクに見えます。</p>
+  <p><b>見つけた経緯：</b>11月30日の毎週チェックです。同じサイトで3回中3回すり抜けました。</p>
+  <p><b>止め方：</b>新しいタブで開くリンクは、ページ自身のスクリプトが動いたあとにもう一度アドレスを確認します。別のサイトに変わっていたら、そのタブは開きません。</p>
+</div>
+
+<h2>12の手口に共通すること</h2>
+<p>どの手口も同じすき間を使っています。Safariは「タップの直後に起きたこと」を「その人が望んだこと」として扱います。だから大事なのは、どの手口が使われているかではなく、<b>押したもの</b>がその結果を約束していたかどうかです。動画の再生ボタンは新しいタブを約束していません。第2話へのリンクはカジノを約束していません。✕が約束しているのは閉じることだけです。PopupBlockは今この考え方で判断しています。押したものは、それが示すことだけをしてよい。それ以外の新しいウインドウやタブの移動は、どの手口から来たものでも止めます。新しい手口を見つけてテストを書くころには、たいていすでにブロックされているのはこのためです。</p>
+
+<h2>Safariの設定でできること・できないこと</h2>
+<div class="card"><ul>
+  <li><b>ポップアップブロック</b>（設定 › アプリ › Safari）は、タップなしで開くウインドウを止めます。オンのままにしてください。ただし上の12の手口はどれも止められません。</li>
+  <li><b>コンテンツブロッカー</b>はバナーを隠し、既知の広告サーバーをブロックします。手口が起きる回数は減りますが、一覧で判断する仕組みなので、タップしたときにページが何をするかには反応できません。詳しくは：<a href="/guide/ja/adblocker-not-working/">Safariの広告ブロックが効かない理由</a></li>
+  <li><b>詐欺Webサイトの警告</b>は、既知の詐欺ページに着いたときに警告します。</li>
+</ul></div>
+
+<h2>自分で試す</h2>
+<p>iPhoneのSafariで<a href="/demo.html">デモページ</a>を開き、「Run（実行）」を押してください。手口1・3・4・5・8・9を再現します。ブロッカーなしなら、それぞれの手口がすり抜けるのが分かります。「広告」の代わりに開くのは example.com なので安全です。私たちの毎週チェックも、このページを基準にしています。</p>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">タップしていない広告ウインドウやタブのすり替えをSafariで止める機能拡張です。自分でタップしたリンクやログイン・決済のウインドウはそのまま開きます。個人情報は収集しません。</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=guide-ja-safari-popup-tricks&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Storeからダウンロード" height="48"></a></p>
+  <p class="cta-sub"><a href="/demo.html">デモページで実際に試す →</a></p>
+</div>
+
+
+<p>無料版で止まるのは手口1・2・6・10・11・12と、5のポップアップ部分です。買い切りのProでは3・4・5・7・8・9も止まります。Proは7日間無料で試せます。</p>
+
+<h2>よくある質問</h2>
+<div class="card">
+  <div class="qa"><p class="q">ポップアップブロックをオンにしているのに、Safariで広告が開くのはなぜですか？</p><p class="a">ポップアップブロックが止めるのは、タップなしで開くウインドウだけです。広告スクリプトはタップした瞬間にウインドウを開くか、新しいウインドウの代わりに今のタブを移動させるので、Safariはあなたが望んだ動作として扱います。</p></div>
+  <div class="qa"><p class="q">タブアンダー広告とは何ですか？</p><p class="a">ページが自分の複製を新しいタブで開き、元のタブを広告へ移動させる手口です。新しいタブで読み続け、あとで広告に気づきます。元のタブで「戻る」を押すより、そのタブを閉じるほうが確実です。</p></div>
+  <div class="qa"><p class="q">広告ブロッカーでこれらの手口は止められますか？</p><p class="a">一部だけです。一覧で判断する広告ブロッカーは既知の広告サーバーを止めるので、手口が起きる回数は減ります。サイト自身のアドレスを使う手口や、タップした瞬間に動く手口には、タップの結果を見張る機能拡張が必要です。</p></div>
+  <div class="qa"><p class="q">Safariで広告が勝手に開くのは、iPhoneがウイルスに感染したからですか？</p><p class="a">たいていは違います。特定のサイトでだけ起きるなら、そのサイトの広告スクリプトです。どのサイトでも起きるなら、設定 › 一般 › VPNとデバイス管理に、見覚えのないプロファイルがないか確認してください。</p></div>
+</div>
+
+  </article>
+  <p class="copy"><a href="/ja/">PopupBlock</a> · <a href="/guide/">ヘルプ</a> · <a href="/privacy.html">プライバシーポリシー</a> · <a href="/en/about/">About</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>
