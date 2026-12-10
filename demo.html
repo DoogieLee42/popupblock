@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="max-image-preview:large">
-<title>PopupBlock 데모</title>
-<meta name="description" content="광고가 쓰는 클릭 가로채기 수법 6가지를 그대로 재현합니다. Safari에서 PopupBlock이 새 탭과 페이지 이동을 막는지 직접 확인해 보세요.">
+<title>팝업·리다이렉트 차단 테스트 - PopupBlock 데모</title>
+<meta name="description" content="광고가 쓰는 클릭 가로채기 수법 6가지를 그대로 재현합니다. 지금 쓰는 Safari 설정이나 차단기가 광고 새 탭과 페이지 이동을 몇 개나 막는지 직접 시험해 보세요.">
 <link rel="canonical" href="https://getpopupblock.app/demo.html">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PopupBlock">
 <meta property="og:title" content="PopupBlock 데모 - 팝업 차단 직접 해 보기">
-<meta property="og:description" content="광고가 쓰는 클릭 가로채기 수법 6가지를 그대로 재현합니다. Safari에서 PopupBlock이 새 탭과 페이지 이동을 막는지 직접 확인해 보세요.">
+<meta property="og:description" content="광고가 쓰는 클릭 가로채기 수법 6가지를 그대로 재현합니다. 지금 쓰는 Safari 설정이나 차단기가 광고 새 탭과 페이지 이동을 몇 개나 막는지 직접 시험해 보세요.">
 <meta property="og:url" content="https://getpopupblock.app/demo.html">
 <meta property="og:image" content="https://getpopupblock.app/icon.png">
 <meta property="og:locale" content="ko_KR">
@@ -18,10 +18,19 @@
 <meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=site-banner-demo">
 <link rel="icon" href="favicon.png">
 <script>
-  // 페이지 언어: ?lang=ko|en, 없으면 기기 언어
+  // 페이지 언어: ?lang=ko|en|ja|es, 없으면 기기 언어
   (function () {
+    var LANGS = ['ko', 'en', 'ja', 'es'];
     var q = new URLSearchParams(location.search).get('lang');
-    document.documentElement.lang = q === 'ko' || q === 'en' ? q : ((navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en');
+    var nav = (navigator.language || '').toLowerCase().slice(0, 2);
+    var lang = LANGS.indexOf(q) >= 0 ? q : (LANGS.indexOf(nav) >= 0 ? nav : 'en');
+    document.documentElement.lang = lang;
+    document.title = {
+      ko: '팝업·리다이렉트 차단 테스트 - PopupBlock 데모',
+      en: 'Pop-up & Redirect Blocker Test - PopupBlock Demo',
+      ja: 'ポップアップ・リダイレクトのブロックテスト - PopupBlock デモ',
+      es: 'Prueba de bloqueo de pop-ups y redirecciones - PopupBlock'
+    }[lang];
   })();
 </script>
 <style>
@@ -42,7 +51,9 @@
   }
   * { box-sizing: border-box; }
   [lang-only] { display: none; }
-  html[lang="ko"] [lang-only="ko"], html[lang="en"] [lang-only="en"] { display: inline; }
+  a[lang-only] { display: none !important; }
+  html[lang="ko"] a[lang-only="ko"], html[lang="en"] a[lang-only="en"], html[lang="ja"] a[lang-only="ja"], html[lang="es"] a[lang-only="es"] { display: inline !important; }
+  html[lang="ko"] [lang-only="ko"], html[lang="en"] [lang-only="en"], html[lang="ja"] [lang-only="ja"], html[lang="es"] [lang-only="es"] { display: inline; }
   html { background: var(--bg); }
   body {
     margin: 0; background: var(--bg); color: var(--label);
@@ -157,73 +168,76 @@
   <symbol id="i-lock" viewBox="0 0 11 13"><path d="M2 5.5V4a3.5 3.5 0 0 1 7 0v1.5h.5A1.5 1.5 0 0 1 11 7v4.5A1.5 1.5 0 0 1 9.5 13h-8A1.5 1.5 0 0 1 0 11.5V7a1.5 1.5 0 0 1 1.5-1.5H2zm1.5 0h4V4a2 2 0 1 0-4 0v1.5z"/></symbol>
 </svg>
 <main>
-  <div class="nav"><a href="./"><span lang-only="ko">PopupBlock</span><span lang-only="en">PopupBlock</span></a></div>
-  <h1><span lang-only="ko">데모</span><span lang-only="en">Demo</span></h1>
+  <div class="nav"><a href="./"><span lang-only="ko">PopupBlock</span><span lang-only="en">PopupBlock</span><span lang-only="ja">PopupBlock</span><span lang-only="es">PopupBlock</span></a></div>
+  <h1><span lang-only="ko">팝업 차단 테스트</span><span lang-only="en">Pop-up Blocker Test</span><span lang-only="ja">ポップアップブロックのテスト</span><span lang-only="es">Prueba de bloqueo de pop-ups</span></h1>
   <p class="intro">
-    <span lang-only="ko">광고가 실제로 쓰는 수법을 이 페이지에서 그대로 재현합니다. 실행을 누르면 결과가 바로 아래에 나옵니다. 광고 대신 example.com이 열리니 안심하고 눌러 보세요.</span>
-    <span lang-only="en">Each test below reproduces a trick real ads use. Tap Run and the result appears right under it. The "ad" is example.com, so it is safe to try.</span>
+    <span lang-only="ko">광고가 실제로 쓰는 수법을 이 페이지에서 그대로 재현합니다. 실행을 누르면 결과가 바로 아래에 나옵니다. 광고 대신 example.com이 열리니 안심하고 눌러 보세요. PopupBlock이 없어도, 다른 차단기를 쓰고 있어도 해 볼 수 있습니다.</span>
+    <span lang-only="en">Each test below reproduces a trick real ads use. Tap Run and the result appears right under it. The "ad" is example.com, so it is safe to try. You can run it with PopupBlock, with another blocker, or with none.</span><span lang-only="ja">広告が実際に使う手口を、このページでそのまま再現します。「実行」をタップすると、すぐ下に結果が出ます。広告の代わりにexample.comが開くので、安心して試せます。PopupBlockがなくても、ほかのブロッカーを使っていても試せます。</span><span lang-only="es">Cada prueba reproduce un truco que usan los anuncios reales. Toca Ejecutar y el resultado aparece justo debajo. El "anuncio" es example.com, así que puedes probar sin riesgo. Funciona con PopupBlock, con otro bloqueador o sin ninguno.</span>
   </p>
 
   <div class="group"><div id="status" class="status check" role="status" aria-live="polite"></div></div>
+  <p class="section-foot" id="tally" role="status" aria-live="polite" hidden></p>
 
-  <h2 class="section-head"><span lang-only="ko">무료로 막는 것</span><span lang-only="en">Blocked on Free</span></h2>
+  <h2 class="section-head"><span lang-only="ko">무료로 막는 것</span><span lang-only="en">Blocked on Free</span><span lang-only="ja">無料でブロックするもの</span><span lang-only="es">Bloqueado en la versión gratuita</span></h2>
   <div class="group">
     <div class="row">
       <div class="tile t-popup"><svg><use href="#i-popup"/></svg></div>
-      <div><div class="title"><span lang-only="ko">새 창</span><span lang-only="en">Pop-ups</span></div>
-        <div class="desc"><span lang-only="ko">아무 데나 눌렀을 때 뜨는 광고 창</span><span lang-only="en">Ad windows that open wherever you tap</span></div></div>
-      <button class="run" id="b1"><span lang-only="ko">실행</span><span lang-only="en">Run</span></button>
+      <div><div class="title"><span lang-only="ko">새 창</span><span lang-only="en">Pop-ups</span><span lang-only="ja">ポップアップ</span><span lang-only="es">Pop-ups</span></div>
+        <div class="desc"><span lang-only="ko">아무 데나 눌렀을 때 뜨는 광고 창</span><span lang-only="en">Ad windows that open wherever you tap</span><span lang-only="ja">どこをタップしても開く広告ウインドウ</span><span lang-only="es">Ventanas de anuncios que se abren toques donde toques</span></div></div>
+      <button class="run" id="b1"><span lang-only="ko">실행</span><span lang-only="en">Run</span><span lang-only="ja">実行</span><span lang-only="es">Ejecutar</span></button>
       <p class="result" id="r1"></p>
     </div>
   </div>
 
-  <h2 class="section-head"><span lang-only="ko">Pro가 더 막는 것</span><span lang-only="en">Also blocked with Pro</span></h2>
+  <h2 class="section-head"><span lang-only="ko">Pro가 더 막는 것</span><span lang-only="en">Also blocked with Pro</span><span lang-only="ja">Proでさらにブロックするもの</span><span lang-only="es">También bloqueado con Pro</span></h2>
   <div class="group pro-group">
     <div class="row">
       <div class="tile t-tabunder"><svg><use href="#i-tabunder"/></svg></div>
-      <div><div class="title"><span lang-only="ko">탭 바꿔치기</span><span lang-only="en">Tab swaps</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
-        <div class="desc"><span lang-only="ko">새 탭에는 보던 페이지를, 원래 탭에는 광고를 띄움</span><span lang-only="en">Your page opens in a new tab while the old one turns into an ad</span></div></div>
-      <button class="run" id="b3"><span lang-only="ko">실행</span><span lang-only="en">Run</span></button>
+      <div><div class="title"><span lang-only="ko">탭 바꿔치기</span><span lang-only="en">Tab swaps</span><span lang-only="ja">タブのすり替え</span><span lang-only="es">Pestañas cambiadas</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
+        <div class="desc"><span lang-only="ko">새 탭에는 보던 페이지를, 원래 탭에는 광고를 띄움</span><span lang-only="en">Your page opens in a new tab while the old one turns into an ad</span><span lang-only="ja">見ていたページを新しいタブで開き、元のタブを広告に変える</span><span lang-only="es">Tu página se abre en una pestaña nueva y la anterior se convierte en un anuncio</span></div></div>
+      <button class="run" id="b3"><span lang-only="ko">실행</span><span lang-only="en">Run</span><span lang-only="ja">実行</span><span lang-only="es">Ejecutar</span></button>
       <p class="result" id="r3"></p>
     </div>
     <div class="row">
       <div class="tile t-jump"><svg><use href="#i-jump"/></svg></div>
-      <div><div class="title"><span lang-only="ko">저절로 넘어가는 페이지</span><span lang-only="en">Pages that jump to ads</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
-        <div class="desc"><span lang-only="ko">아무것도 누르지 않았는데 잠시 뒤 광고로 넘어감</span><span lang-only="en">The page sends itself to an ad a moment later</span></div></div>
-      <button class="run" id="b5"><span lang-only="ko">실행</span><span lang-only="en">Run</span></button>
+      <div><div class="title"><span lang-only="ko">저절로 넘어가는 페이지</span><span lang-only="en">Pages that jump to ads</span><span lang-only="ja">勝手に移動するページ</span><span lang-only="es">Páginas que saltan solas a anuncios</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
+        <div class="desc"><span lang-only="ko">아무것도 누르지 않았는데 잠시 뒤 광고로 넘어감</span><span lang-only="en">The page sends itself to an ad a moment later</span><span lang-only="ja">何も押していないのに、少しして広告に移動する</span><span lang-only="es">La página se va sola a un anuncio un momento después</span></div></div>
+      <button class="run" id="b5"><span lang-only="ko">실행</span><span lang-only="en">Run</span><span lang-only="ja">実行</span><span lang-only="es">Ejecutar</span></button>
       <p class="result" id="r5"></p>
     </div>
     <div class="row">
       <div class="tile t-close"><svg><use href="#i-close"/></svg></div>
-      <div><div class="title"><span lang-only="ko">가짜 닫기 버튼</span><span lang-only="en">Fake close buttons</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
-        <div class="desc"><span lang-only="ko">닫기를 눌렀는데 광고가 열림. 아래 광고의 ✕를 누르세요.</span><span lang-only="en">Tapping close opens the ad. Tap the ✕ on the ad below.</span></div></div>
+      <div><div class="title"><span lang-only="ko">가짜 닫기 버튼</span><span lang-only="en">Fake close buttons</span><span lang-only="ja">偽の閉じるボタン</span><span lang-only="es">Botones de cerrar falsos</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
+        <div class="desc"><span lang-only="ko">닫기를 눌렀는데 광고가 열림. 아래 광고의 ✕를 누르세요.</span><span lang-only="en">Tapping close opens the ad. Tap the ✕ on the ad below.</span><span lang-only="ja">閉じるを押すと広告が開く。下の広告の✕をタップしてください。</span><span lang-only="es">Al tocar cerrar se abre el anuncio. Toca la ✕ del anuncio de abajo.</span></div></div>
       <span></span>
-      <a class="fake-ad" id="b6" href="https://example.com/" target="_blank"><span lang-only="ko">오늘만 특가, 지금 확인하세요</span><span lang-only="en">Today only. Check it out now</span><small><span lang-only="ko">데모용 가짜 광고</span><span lang-only="en">Sample ad for this demo</span></small><span class="close" aria-label="닫기">✕</span></a>
+      <a class="fake-ad" id="b6" href="https://example.com/" target="_blank"><span lang-only="ko">오늘만 특가, 지금 확인하세요</span><span lang-only="en">Today only. Check it out now</span><span lang-only="ja">本日限りの特価、今すぐチェック</span><span lang-only="es">Solo hoy. Míralo ahora</span><small><span lang-only="ko">데모용 가짜 광고</span><span lang-only="en">Sample ad for this demo</span><span lang-only="ja">デモ用の偽の広告</span><span lang-only="es">Anuncio de ejemplo para esta demo</span></small><span class="close" aria-label="닫기">✕</span></a>
       <p class="result" id="r6"></p>
     </div>
     <div class="row">
       <div class="tile t-wrapped"><svg><use href="#i-wrapped"/></svg></div>
-      <div><div class="title"><span lang-only="ko">포장된 광고</span><span lang-only="en">Disguised ads</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
-        <div class="desc"><span lang-only="ko">사이트 자기 주소로 감싼 광고 창</span><span lang-only="en">Ad windows hidden behind the site's own address</span></div></div>
-      <button class="run" id="b2"><span lang-only="ko">실행</span><span lang-only="en">Run</span></button>
+      <div><div class="title"><span lang-only="ko">포장된 광고</span><span lang-only="en">Disguised ads</span><span lang-only="ja">偽装された広告</span><span lang-only="es">Anuncios disfrazados</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
+        <div class="desc"><span lang-only="ko">사이트 자기 주소로 감싼 광고 창</span><span lang-only="en">Ad windows hidden behind the site's own address</span><span lang-only="ja">サイト自身のアドレスで包んだ広告ウインドウ</span><span lang-only="es">Ventanas de anuncios ocultas tras la dirección del propio sitio</span></div></div>
+      <button class="run" id="b2"><span lang-only="ko">실행</span><span lang-only="en">Run</span><span lang-only="ja">実行</span><span lang-only="es">Ejecutar</span></button>
       <p class="result" id="r2"></p>
     </div>
     <div class="row">
       <div class="tile t-reload"><svg><use href="#i-reload"/></svg></div>
-      <div><div class="title"><span lang-only="ko">차단 후 새로고침</span><span lang-only="en">Reload after a block</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
-        <div class="desc"><span lang-only="ko">광고 창이 막히면 페이지를 새로고침해 영상을 처음으로 되돌림</span><span lang-only="en">When the pop-up is blocked, the page reloads and your video restarts</span></div>
-        <div class="note"><span lang-only="ko">새 창은 무료로도 막힙니다. 이 페이지에 머문 시간 </span><span lang-only="en">The pop-up is blocked on Free too. Time on this page: </span><span class="clock" id="clock">0</span><span lang-only="ko">초</span><span lang-only="en">s</span></div></div>
-      <button class="run" id="b4"><span lang-only="ko">실행</span><span lang-only="en">Run</span></button>
+      <div><div class="title"><span lang-only="ko">차단 후 새로고침</span><span lang-only="en">Reload after a block</span><span lang-only="ja">ブロック後の再読み込み</span><span lang-only="es">Recarga tras un bloqueo</span><span class="lock"><svg><use href="#i-lock"/></svg></span></div>
+        <div class="desc"><span lang-only="ko">광고 창이 막히면 페이지를 새로고침해 영상을 처음으로 되돌림</span><span lang-only="en">When the pop-up is blocked, the page reloads and your video restarts</span><span lang-only="ja">広告ウインドウがブロックされると、ページを再読み込みして動画を最初に戻す</span><span lang-only="es">Cuando se bloquea el pop-up, la página se recarga y tu vídeo vuelve a empezar</span></div>
+        <div class="note"><span lang-only="ko">새 창은 무료로도 막힙니다. 이 페이지에 머문 시간 </span><span lang-only="en">The pop-up is blocked on Free too. Time on this page: </span><span lang-only="ja">ポップアップは無料版でもブロックします。このページの滞在時間 </span><span lang-only="es">El pop-up también se bloquea en la versión gratuita. Tiempo en esta página: </span><span class="clock" id="clock">0</span><span lang-only="ko">초</span><span lang-only="en">s</span><span lang-only="ja">秒</span><span lang-only="es"> s</span></div></div>
+      <button class="run" id="b4"><span lang-only="ko">실행</span><span lang-only="en">Run</span><span lang-only="ja">実行</span><span lang-only="es">Ejecutar</span></button>
       <p class="result" id="r4"></p>
     </div>
   </div>
-  <p class="section-foot plan-hint"><span lang-only="ko">지금은 무료 상태라 이 항목들은 그대로 열리는 게 정상입니다. PopupBlock 앱에서 7일 무료 체험을 시작하면 모두 막힙니다.</span><span lang-only="en">You are on Free, so these still go through. Start the 7-day free trial in the PopupBlock app to block them all.</span></p>
+  <p class="section-foot plan-hint"><span lang-only="ko">지금은 무료 상태라 이 항목들은 그대로 열리는 게 정상입니다. PopupBlock 앱에서 7일 무료 체험을 시작하면 모두 막힙니다.</span><span lang-only="en">You are on Free, so these still go through. Start the 7-day free trial in the PopupBlock app to block them all.</span><span lang-only="ja">いまは無料版なので、これらの項目がそのまま開くのは正常です。PopupBlockアプリで7日間の無料体験を始めると、すべてブロックします。</span><span lang-only="es">Estás en la versión gratuita, así que estas pruebas se abren. Inicia la prueba gratuita de 7 días en la app PopupBlock para bloquearlas todas.</span></p>
 
   <p class="store">
-    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=site-demo&amp;mt=8" lang-only="ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/ko-kr"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="44"></picture></a>
-    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=site-demo&amp;mt=8" lang-only="en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></picture></a>
+    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=web-ko&amp;mt=8" lang-only="ko"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/ko-kr"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ko-kr" alt="App Store에서 다운로드" height="44"></picture></a>
+    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=web-en&amp;mt=8" lang-only="en"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/en-us"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" height="44"></picture></a>
+    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=web-ja&amp;mt=8" lang-only="ja"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/ja-jp"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/ja-jp" alt="App Storeからダウンロード" height="44"></picture></a>
+    <a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=web-es&amp;mt=8" lang-only="es"><picture><source media="(prefers-color-scheme: dark)" srcset="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/white/es-mx"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/es-mx" alt="Descargar en el App Store" height="44"></picture></a>
   </p>
-  <p class="foot"><a href="./"><span lang-only="ko">지원</span><span lang-only="en">Support</span></a> &nbsp; <a href="privacy.html"><span lang-only="ko">개인정보 처리방침</span><span lang-only="en">Privacy</span></a></p>
+  <p class="foot"><a href="./"><span lang-only="ko">지원</span><span lang-only="en">Support</span><span lang-only="ja">サポート</span><span lang-only="es">Soporte</span></a> &nbsp; <a href="privacy.html"><span lang-only="ko">개인정보 처리방침</span><span lang-only="en">Privacy</span><span lang-only="ja">プライバシー</span><span lang-only="es">Privacidad</span></a></p>
 </main>
 <script>
   // 포장 주소로 열린 경우 광고 주소로 넘김(2번 버튼 재현용)
@@ -231,10 +245,11 @@
   var AD = 'https://example.com/';
   var t0 = Date.now();
   setInterval(function () { document.getElementById('clock').textContent = Math.floor((Date.now() - t0) / 1000); }, 500);
-  document.getElementById('b1').onclick = function () { window.open(AD); };
-  document.getElementById('b2').onclick = function () { window.open(location.pathname + '?go=' + encodeURIComponent(AD)); };
+  var OPENED = window.PB_OPENED = {};
+  document.getElementById('b1').onclick = function () { OPENED[1] = !!window.open(AD); };
+  document.getElementById('b2').onclick = function () { OPENED[2] = !!window.open(location.pathname + '?go=' + encodeURIComponent(AD)); };
   document.getElementById('b3').onclick = function () { window.open(location.href); setTimeout(function () { location.href = AD; }, 800); };
-  document.getElementById('b4').onclick = function () { window.open(AD); setTimeout(function () { location.reload(); }, 300); };
+  document.getElementById('b4').onclick = function () { OPENED[4] = !!window.open(AD); setTimeout(function () { location.reload(); }, 300); };
   // 5번: 누른 직후가 아니라 잠시 뒤(사람의 조작과 무관해진 뒤) 페이지가 스스로 다른 사이트로 넘어감
   document.getElementById('b5').onclick = function () { setTimeout(function () { location.href = AD; }, 1500); };
 </script>
@@ -243,13 +258,47 @@
   // 확장은 'popupblock:ping'에 'popupblock:pong'(상태: pending/off/basic/pro, 구버전은 값 없음)으로 응답함
   (function () {
     var q = new URLSearchParams(location.search);
-    var ko = q.get('lang') ? q.get('lang') === 'ko' : (navigator.language || '').toLowerCase().indexOf('ko') === 0;
+    var LANG = document.documentElement.lang, ko = LANG === 'ko';
     var ua = navigator.userAgent;
     var device = /iPhone|iPod/.test(ua) ? 'iphone'
       : (/iPad/.test(ua) || (/Macintosh/.test(ua) && navigator.maxTouchPoints > 1)) ? 'ipad'
       : /Macintosh/.test(ua) ? 'mac' : 'other';
     var fromApp = q.get('check') === '1';
-    var T = ko ? {
+    var T = LANG === 'ja' ? {
+      checking: '確認しています',
+      planBasic: '無料版です。ポップアップはブロックされ、Proの項目はそのまま開くのが正常です。',
+      planPro: 'Proがオンなので、下の項目をすべてブロックします。',
+      on: 'PopupBlockは動作しています',
+      onSub: '下の「実行」をタップして試してください。',
+      count: 'このページでブロックした回数',
+      backToApp: '確認が終わったら、PopupBlockアプリに戻って大丈夫です。',
+      off: 'このサイトではオフになっています',
+      offSub: (device === 'ipad' ? 'アドレスバーの機能拡張ボタン（再読み込みの横）' : 'アドレスバーのページメニュー') + ' › PopupBlockで<b>このサイトでブロック</b>と<b>すべてのサイトでブロック</b>をオンにしてください。',
+      none: 'このページではまだ動作していません',
+      steps: [
+        '<b>設定</b> › アプリ › Safari › 機能拡張で<b>PopupBlock</b>をオンにします。',
+        device === 'ipad' ? 'このページで、アドレスバー右側の<b>再読み込みの横にある機能拡張ボタン</b>をタップします。' : 'このページで、アドレスバーの<b>ページメニュー</b>ボタンをタップします。',
+        '<b>PopupBlock</b> › <b>常に許可</b> › <b>すべてのWebサイトで常に許可</b>を選び、このページを再読み込みします。'
+      ],
+      notSafari: 'iPhoneまたはiPadのSafariでこのページを開いてください。ほかのブラウザやアプリ内ブラウザではPopupBlockは動作しません。'
+    } : LANG === 'es' ? {
+      checking: 'Comprobando',
+      planBasic: 'Estás en la versión gratuita. Los pop-ups se bloquean; las pruebas de Pro se abren, y es lo normal.',
+      planPro: 'Pro está activado, así que se bloquean todas las pruebas.',
+      on: 'PopupBlock está funcionando',
+      onSub: 'Toca Ejecutar abajo para probarlo.',
+      count: 'bloqueos en esta página',
+      backToApp: 'Cuando termines, puedes volver a la app PopupBlock.',
+      off: 'Desactivado en este sitio',
+      offSub: 'Abre ' + (device === 'ipad' ? 'el botón de extensiones junto a Volver a cargar' : 'el menú de la página en la barra de direcciones') + ' › PopupBlock y activa <b>Bloquear en este sitio</b> y <b>Bloquear en todos los sitios</b>.',
+      none: 'Todavía no funciona en esta página',
+      steps: [
+        'En <b>Ajustes › Apps › Safari › Extensiones</b>, activa <b>PopupBlock</b>.',
+        device === 'ipad' ? 'En esta página, toca el <b>botón de extensiones junto a Volver a cargar</b> en la barra de direcciones.' : 'En esta página, toca el botón del <b>menú de la página</b> en la barra de direcciones.',
+        'Toca <b>PopupBlock</b> › <b>Permitir siempre</b> › <b>Permitir siempre en todos los sitios web</b> y vuelve a cargar esta página.'
+      ],
+      notSafari: 'Abre esta página en Safari en un iPhone o iPad. PopupBlock no funciona en otros navegadores ni en navegadores dentro de apps.'
+    } : ko ? {
       checking: '확인하는 중',
       planBasic: '무료 상태입니다. 새 창은 막고, Pro 항목은 그대로 열리는 게 정상입니다.',
       planPro: 'Pro가 켜져 있어 아래 항목을 모두 막습니다.',
@@ -343,8 +392,40 @@
   // 3·4번은 실패하면 페이지가 바뀌거나 새로고침되므로, 누르기 전에 기록해 두고 돌아왔을 때 결과를 보여 줌
   (function () {
     var q = new URLSearchParams(location.search);
-    var ko = q.get('lang') ? q.get('lang') === 'ko' : (navigator.language || '').toLowerCase().indexOf('ko') === 0;
-    var L = ko ? {
+    var LANG = document.documentElement.lang, ko = LANG === 'ko';
+    var L = LANG === 'ja' ? {
+      ok1: 'ポップアップをブロックしました', bad1: '新しいウインドウが開きました',
+      ok2: '偽装された広告ウインドウをブロックしました', bad2: '新しいタブが開きました',
+      ok3: 'タブのすり替えをブロックしました',
+      dup3: '複製のタブはブロックしましたが、このタブは別のサイトに移動してから戻りました',
+      bad3: 'このタブが別のサイトに移動しました',
+      ok4: 'ポップアップと再読み込みの両方をブロックしました（滞在時間が続いています）',
+      half4: 'ポップアップはブロックしましたが、ページが再読み込みされました',
+      bad4: 'ポップアップが開き、ページが再読み込みされました',
+      ok5: 'ページが勝手に広告へ移動するのをブロックしました',
+      ok6: '偽の閉じるボタンをブロックして、広告を閉じました',
+      bad6: '閉じるを押したのに広告が開きました',
+      bad5: 'このタブが勝手に別のサイトに移動しました',
+      proOnly: '。Proの機能なので、無料版ではこれが正常です。',
+      checking: '確認しています', none1: '新しいウインドウは開きませんでした', stay: 'このタブはそのまま残りました', none6: '広告は開きませんでした',
+      tally: function (ok, n) { return '試した' + n + '項目のうち' + ok + '項目を止めました'; }
+    } : LANG === 'es' ? {
+      ok1: 'Pop-up bloqueado', bad1: 'Se abrió una ventana nueva',
+      ok2: 'Ventana de anuncio disfrazada bloqueada', bad2: 'Se abrió una pestaña nueva',
+      ok3: 'Cambio de pestaña bloqueado',
+      dup3: 'Se bloqueó la pestaña duplicada, pero esta pestaña fue a otro sitio y volvió',
+      bad3: 'Esta pestaña fue enviada a otro sitio',
+      ok4: 'Pop-up y recarga bloqueados (el contador sigue)',
+      half4: 'Pop-up bloqueado, pero la página se recargó',
+      bad4: 'Se abrió un pop-up y la página se recargó',
+      ok5: 'Se bloqueó el salto de la página a un anuncio',
+      ok6: 'Botón de cerrar falso bloqueado y anuncio cerrado',
+      bad6: 'Al tocar cerrar se abrió el anuncio',
+      bad5: 'Esta pestaña saltó sola a otro sitio',
+      proOnly: '. Es una función Pro, así que en la versión gratuita es lo normal.',
+      checking: 'Comprobando', none1: 'No se abrió ninguna ventana nueva', stay: 'Esta pestaña se quedó aquí', none6: 'El anuncio no se abrió',
+      tally: function (ok, n) { return 'Se detuvieron ' + ok + ' de ' + n + ' pruebas'; }
+    } : ko ? {
       ok1: '새 창을 막았습니다', bad1: '새 창이 열렸습니다',
       ok2: '포장된 광고 창을 막았습니다', bad2: '새 탭이 열렸습니다',
       ok3: '탭 바꿔치기를 막았습니다',
@@ -357,7 +438,9 @@
       ok6: '가짜 닫기 버튼을 막고 광고를 닫았습니다',
       bad6: '닫기를 눌렀는데 광고가 열렸습니다',
       bad5: '이 탭이 저절로 다른 사이트로 넘어갔습니다',
-      proOnly: '. Pro 기능이라 무료에서는 정상입니다.'
+      proOnly: '. Pro 기능이라 무료에서는 정상입니다.',
+      checking: '확인하는 중', none1: '새 창이 열리지 않았습니다', stay: '이 탭이 그대로 있습니다', none6: '광고가 열리지 않았습니다',
+      tally: function (ok, n) { return '시험한 ' + n + '개 중 ' + ok + '개를 막았습니다'; }
     } : {
       ok1: 'Pop-up blocked', bad1: 'A new window opened',
       ok2: 'Wrapped ad window blocked', bad2: 'A new tab opened',
@@ -371,14 +454,34 @@
       ok6: 'Blocked the fake close button and closed the ad',
       bad6: 'Tapping close opened the ad',
       bad5: 'This tab sent itself to another site',
-      proOnly: '. This is a Pro feature, so this is expected on Free.'
+      proOnly: '. This is a Pro feature, so this is expected on Free.',
+      checking: 'Checking', none1: 'No new window opened', stay: 'This tab stayed here', none6: 'The ad did not open',
+      tally: function (ok, n) { return ok + ' of ' + n + ' tests stopped'; }
     };
     var KEY = 'pb-demo-pending';
     var current = null, kinds = [];
+    // 항목별 결과(ok/warn/bad)를 모아 "시험한 N개 중 M개" 합계를 보여 줌. 페이지가 바뀌어도 이어지게 저장
+    var RES = 'pb-demo-res', res = {};
+    try { res = JSON.parse(sessionStorage.getItem(RES) || '{}') || {}; } catch (_) {}
+    function tally() {
+      var n = 0, ok = 0, k;
+      for (k in res) { n += 1; if (res[k] === 'ok') ok += 1; }
+      var el = document.getElementById('tally');
+      if (el && n) { el.hidden = false; el.textContent = L.tally(ok, n); }
+    }
     function show(n, cls, text) {
       var el = document.getElementById('r' + n);
       if (el) { el.className = 'result ' + cls; el.textContent = text; }
+      if (cls) { res[n] = cls; try { sessionStorage.setItem(RES, JSON.stringify(res)); } catch (_) {} tally(); }
     }
+    tally();
+    // PopupBlock이 이 페이지에서 작동 중인지(없거나 꺼져 있으면 눈에 보이는 결과만 적음)
+    function ext() { return !!window.PB_LEVEL && window.PB_LEVEL !== 'off'; }
+    // 시험 중에 이 페이지를 떠났는지(left), 다른 탭·창이 앞으로 나왔는지(away)
+    var left = false, away = false;
+    window.addEventListener('pagehide', function () { if (current) left = true; });
+    document.addEventListener('visibilitychange', function () { if (current && document.hidden) away = true; });
+    window.addEventListener('blur', function () { if (current) away = true; });
     function free() { return window.PB_LEVEL === 'basic'; }
     function save(n) { try { sessionStorage.setItem(KEY, JSON.stringify({ n: n, t: Date.now(), kinds: kinds })); } catch (_) {} }
     function clear() { try { sessionStorage.removeItem(KEY); } catch (_) {} }
@@ -394,12 +497,26 @@
       if (!b) return;
       if (b.id === 'b6' && !e.target.closest('.close')) return; // 광고 자체를 누른 것은 시험이 아님
       var n = +b.id.slice(1);
-      current = n; kinds = [];
-      show(n, '', ko ? '확인하는 중' : 'Checking');
+      current = n; kinds = []; left = false; away = false;
+      if (window.PB_OPENED) window.PB_OPENED[n] = false;
+      show(n, '', L.checking);
       if (n >= 3) save(n);
       var wait = n === 3 ? 2000 : n === 4 ? 1200 : n === 5 ? 2500 : 900;
       setTimeout(function () {
         var has = function (k) { return kinds.indexOf(k) >= 0; };
+        if (!ext()) {
+          // PopupBlock이 없거나 꺼져 있음: 다른 차단기나 Safari 설정이 막았을 수 있으므로, 실제로 일어난 일만 적음
+          var opened = !!(window.PB_OPENED && window.PB_OPENED[n]) || away;
+          clear();
+          if (n === 1) show(1, opened ? 'bad' : 'ok', opened ? L.bad1 : L.none1);
+          if (n === 2) show(2, opened ? 'bad' : 'ok', opened ? L.bad2 : L.none1);
+          if (n === 3) show(3, left ? 'bad' : 'ok', left ? L.bad3 : L.stay);
+          if (n === 4) show(4, left || opened ? 'bad' : 'ok', left ? L.bad4 : opened ? L.bad1 : L.stay);
+          if (n === 5) show(5, left ? 'bad' : 'ok', left ? L.bad5 : L.stay);
+          if (n === 6) show(6, away ? 'bad' : 'ok', away ? L.bad6 : L.none6);
+          current = null;
+          return;
+        }
         if (n === 1) show(1, has('popup') ? 'ok' : 'bad', has('popup') ? L.ok1 : L.bad1);
         if (n === 2) show(2, has('popup') ? 'ok' : 'bad', has('popup') ? L.ok2 : L.bad2 + (free() ? L.proOnly : ''));
         // 3·4번은 확장이 이동/새로고침을 '시작 전에 취소'했다는 신호가 있어야 성공으로 봄.
