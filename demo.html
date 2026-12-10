@@ -347,10 +347,11 @@
     function counter() {
       return '<div class="count"><span class="n" id="pbCount">' + blocked + '</span><span class="l">' + T.count + '</span></div>';
     }
-    // 이 페이지에서 확장이 막을 때마다 숫자가 올라감(진단용 알림은 세지 않음)
+    // 이 페이지에서 확장이 막을 때마다 숫자가 올라감(진단용 알림과 무료라서 통과시킨 것은 세지 않음)
     document.addEventListener('popupblock:blocked', function (e) {
       var k = ''; try { k = JSON.parse(e.detail).kind; } catch (_) {}
-      if (k === 'navinfo' || k === 'dup' || k === 'allowed') return;
+      // missed: 무료라서 통과시킨 것, contract-diff: 진단용 기록 → 막은 것이 아님
+      if (k === 'navinfo' || k === 'dup' || k === 'allowed' || k === 'missed' || k === 'contract-diff') return;
       blocked += 1;
       var n = document.getElementById('pbCount');
       if (n) { n.textContent = blocked; n.classList.remove('bump'); void n.offsetWidth; n.classList.add('bump'); }
