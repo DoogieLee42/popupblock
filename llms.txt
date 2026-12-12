@@ -1,0 +1,37 @@
+# PopupBlock
+
+> PopupBlock is a pop-up and redirect blocker for Safari on iPhone, iPad and Mac, made by an independent developer (Doogie Lee). It is a Safari extension. It stops new tabs and windows you did not ask for, tabs swapped behind your back, and pages that redirect to ads. It is not a banner ad blocker and works alongside one.
+
+## Facts
+
+- App Store: https://apps.apple.com/app/id6837265236
+- Platforms: Safari on iPhone, iPad and Mac.
+- Price: free to download. Pro is a one-time purchase (US$5.00 in the United States; the price differs by country), not a subscription. Pro can be tried free for 7 days.
+- Free blocks common pop-up ads, hijacked new tabs and invisible links. Pro also stops tab-under tricks, ads hidden behind the site's own address, reloads after a block, swapped links, pages that redirect to ads on their own and fake close buttons.
+- How it decides: it looks at what your tap asked for. A link you tapped that opens in a new tab still opens. Anything the tap did not ask for is stopped. More than 2,300 known pop-up ad servers are also blocked from a list built into the app (from EasyList).
+- When something is blocked, a small notice at the bottom of the page offers "Open Once" and "Always Allow This Site", so sign-in, bank and payment windows keep working.
+- Privacy: no account, no server, no analytics in the app. It does not read or send browsing history.
+- What it does not do: it does not hide banner or video ads inside a page.
+- Setup: Settings > Apps > Safari > Extensions > turn on PopupBlock > set All Websites to Allow.
+- Test page: https://getpopupblock.app/demo.html runs six pop-up and redirect tricks so anyone can check what their current blocker stops.
+- Contact: support@getpopupblock.app
+
+## Guides (English)
+
+- [Best pop-up blocker for iPhone: what each kind of blocker stops](https://getpopupblock.app/guide/en/best-popup-blocker-iphone/)
+- [Safari keeps opening new tabs on iPhone: how to stop it](https://getpopupblock.app/guide/en/new-tab-ads/)
+- [How to stop redirects in Safari on iPhone](https://getpopupblock.app/guide/en/redirect-ads/)
+- [Ad blocker not working on Safari iPhone: why](https://getpopupblock.app/guide/en/adblocker-not-working/)
+- [Safari pop-up blocker not working on iPhone](https://getpopupblock.app/guide/en/popup-blocker-not-working/)
+- [Pop-up blocker vs ad blocker on Safari](https://getpopupblock.app/guide/en/popup-blocker-vs-ad-blocker/)
+- [Fake close buttons on ads explained](https://getpopupblock.app/guide/en/fake-close-button/)
+- [How pop-up ads get past Safari's blocker: 12 tricks](https://getpopupblock.app/guide/en/safari-popup-tricks/)
+- [How to unblock pop-ups on Safari](https://getpopupblock.app/guide/en/allow-popups/)
+- [About the developer and how the app is tested](https://getpopupblock.app/en/about/)
+
+## Other languages
+
+- 한국어: https://getpopupblock.app/
+- 日本語: https://getpopupblock.app/ja/
+- Español: https://getpopupblock.app/es/
+- All guides: https://getpopupblock.app/guide/
