@@ -1,23 +1,33 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://getpopupblock.app/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/en/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/ja/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/es/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/privacy.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/demo.html</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/guide/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/en/about/</loc><lastmod>2026-12-15</lastmod></url>
-  <url><loc>https://getpopupblock.app/about/</loc><lastmod>2026-12-15</lastmod></url>
+  <url><loc>https://getpopupblock.app/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/en/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/ja/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/es/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/de/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/fr/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/pt/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/privacy.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/demo.html</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/en/about/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/about/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/adblock-vs-popupblock/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/chrome-iphone-ads/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/click-hijacking/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/de/adblocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/de/fake-virus-warning/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/de/new-tab-ads/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/de/popup-blocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/de/redirect-ads/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/adblocker-not-working/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/allow-popups-one-site-iphone/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/allow-popups/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/bank-popup-blocked/</loc><lastmod>2026-11-25</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/best-popup-blocker-iphone/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/en/chrome-iphone-ads/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/fake-close-button/</loc><lastmod>2026-11-22</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/en/fake-virus-warning/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/iphone-popup-blocker/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/mac-safari-popups/</loc><lastmod>2026-12-04</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/en/new-tab-ads/</loc><lastmod>2026-12-04</lastmod></url>
@@ -28,16 +38,23 @@
   <url><loc>https://getpopupblock.app/guide/es/adblocker-not-working/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/es/allow-popups/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/es/fake-close-button/</loc><lastmod>2026-12-02</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/es/fake-virus-warning/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/es/new-tab-ads/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/es/popup-blocker-not-working/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/es/redirect-ads/</loc><lastmod>2026-12-02</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/extension-not-working/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/fake-close-button/</loc><lastmod>2026-11-22</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/fake-virus-warning/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/fr/adblocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/fr/fake-virus-warning/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/fr/new-tab-ads/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/fr/popup-blocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/fr/redirect-ads/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/install-safari-extension/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ipad-safari-popups/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ja/adblocker-not-working/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ja/allow-popups/</loc><lastmod>2026-12-05</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/ja/chrome-iphone-ads/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ja/fake-close-button/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ja/fake-virus-warning/</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/ja/iphone-popup-blocker/</loc><lastmod>2026-12-10</lastmod></url>
@@ -49,6 +66,11 @@
   <url><loc>https://getpopupblock.app/guide/ja/safari-popup-tricks/</loc><lastmod>2026-12-05</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/new-tab-ads/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/popup-block-not-working/</loc><lastmod>2026-11-21</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/pt/adblocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/pt/fake-virus-warning/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/pt/new-tab-ads/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/pt/popup-blocker-not-working/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://getpopupblock.app/guide/pt/redirect-ads/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/reload-after-block/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/safari-adblock-recommend/</loc><lastmod>2026-11-21</lastmod></url>
   <url><loc>https://getpopupblock.app/guide/safari-popup-settings/</loc><lastmod>2026-11-21</lastmod></url>

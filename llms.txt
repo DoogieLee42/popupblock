@@ -27,6 +27,8 @@
 - [Fake close buttons on ads explained](https://getpopupblock.app/guide/en/fake-close-button/)
 - [How pop-up ads get past Safari's blocker: 12 tricks](https://getpopupblock.app/guide/en/safari-popup-tricks/)
 - [How to unblock pop-ups on Safari](https://getpopupblock.app/guide/en/allow-popups/)
+- [iPhone virus warning pop-up in Safari: is it real?](https://getpopupblock.app/guide/en/fake-virus-warning/)
+- [Chrome on iPhone keeps opening ad tabs: what you can and can't block](https://getpopupblock.app/guide/en/chrome-iphone-ads/)
 - [About the developer and how the app is tested](https://getpopupblock.app/en/about/)
 
 ## Other languages
@@ -34,4 +36,7 @@
 - 한국어: https://getpopupblock.app/
 - 日本語: https://getpopupblock.app/ja/
 - Español: https://getpopupblock.app/es/
+- Deutsch: https://getpopupblock.app/de/
+- Français: https://getpopupblock.app/fr/
+- Português: https://getpopupblock.app/pt/
 - All guides: https://getpopupblock.app/guide/
