@@ -27,9 +27,64 @@
 - [Fake close buttons on ads explained](https://getpopupblock.app/guide/en/fake-close-button/)
 - [How pop-up ads get past Safari's blocker: 12 tricks](https://getpopupblock.app/guide/en/safari-popup-tricks/)
 - [How to unblock pop-ups on Safari](https://getpopupblock.app/guide/en/allow-popups/)
+- [Does iPhone have a pop-up blocker? Where it is and what it misses](https://getpopupblock.app/guide/en/iphone-popup-blocker/)
+- [Can you allow pop-ups for just one site on iPhone?](https://getpopupblock.app/guide/en/allow-popups-one-site-iphone/)
+- [Bank or payment window won't open in Safari: how to fix it](https://getpopupblock.app/guide/en/bank-popup-blocked/)
+- ["Pop-up Window Blocked" in Safari on Mac: how to allow it](https://getpopupblock.app/guide/en/mac-safari-popups/)
 - [iPhone virus warning pop-up in Safari: is it real?](https://getpopupblock.app/guide/en/fake-virus-warning/)
 - [Chrome on iPhone keeps opening ad tabs: what you can and can't block](https://getpopupblock.app/guide/en/chrome-iphone-ads/)
 - [About the developer and how the app is tested](https://getpopupblock.app/en/about/)
+
+## Guides in other languages
+
+### 日本語
+
+- [Safariで新規タブが勝手に開く？iPhoneで広告タブを止める方法](https://getpopupblock.app/guide/ja/new-tab-ads/)
+- [Safariの広告ブロックが効かない？iPhoneで広告タブが止まらない理由](https://getpopupblock.app/guide/ja/adblocker-not-working/)
+- [iPhoneのSafariでポップアップブロックが効かない理由と対策](https://getpopupblock.app/guide/ja/popup-blocker-not-working/)
+- [iPhoneでリダイレクトをブロックする方法：Safariのリダイレクト広告を止める](https://getpopupblock.app/guide/ja/redirect-ads/)
+- [iPhoneのポップアップブロックアプリの選び方：3種類の違いと自分で試す方法](https://getpopupblock.app/guide/ja/iphone-popup-blocker/)
+- [Safariで勝手にページが開く・タブが増えるのはウイルス？原因と対処](https://getpopupblock.app/guide/ja/fake-virus-warning/)
+- [広告の×ボタンを押すと開く？偽の閉じるボタンの正体](https://getpopupblock.app/guide/ja/fake-close-button/)
+- [ポップアップブロックと広告ブロックの違い：Safariで広告タブが止まらないときはどちら？](https://getpopupblock.app/guide/ja/popup-blocker-vs-ad-blocker/)
+- [Safariのポップアップブロックをすり抜ける広告の手口12種類（実際のサイトで確認）](https://getpopupblock.app/guide/ja/safari-popup-tricks/)
+- [iPhoneのChromeで広告タブが勝手に開く？止める方法と拡張機能が使えない理由](https://getpopupblock.app/guide/ja/chrome-iphone-ads/)
+- [Safariでポップアップを許可する方法（iPhone・iPad・Mac）](https://getpopupblock.app/guide/ja/allow-popups/)
+- [Macの「ポップアップウインドウがブロックされました」を許可する方法（Safari）](https://getpopupblock.app/guide/ja/mac-safari-popups/)
+
+### Español
+
+- [¿Safari abre pestañas solo en tu iPhone? Así lo evitas](https://getpopupblock.app/guide/es/new-tab-ads/)
+- [¿El bloqueador de anuncios no funciona en Safari del iPhone? Por qué pasa](https://getpopupblock.app/guide/es/adblocker-not-working/)
+- [Bloqueador de ventanas emergentes no funciona en Safari](https://getpopupblock.app/guide/es/popup-blocker-not-working/)
+- [Cómo bloquear anuncios que redirigen en Safari (iPhone)](https://getpopupblock.app/guide/es/redirect-ads/)
+- [Aviso de virus en Safari del iPhone: ¿es real?](https://getpopupblock.app/guide/es/fake-virus-warning/)
+- [¿El botón cerrar del anuncio abre el anuncio? Te explico](https://getpopupblock.app/guide/es/fake-close-button/)
+- [Cómo permitir ventanas emergentes en Safari (iPhone y Mac)](https://getpopupblock.app/guide/es/allow-popups/)
+
+### Deutsch
+
+- [Safari öffnet von selbst neue Tabs? So stoppst du es am iPhone](https://getpopupblock.app/guide/de/new-tab-ads/)
+- [Werbeblocker funktioniert nicht in Safari (iPhone)? Die Gründe](https://getpopupblock.app/guide/de/adblocker-not-working/)
+- [Pop-up-Blocker in Safari funktioniert nicht? Das steckt dahinter](https://getpopupblock.app/guide/de/popup-blocker-not-working/)
+- [Safari leitet ständig weiter? Weiterleitungen am iPhone stoppen](https://getpopupblock.app/guide/de/redirect-ads/)
+- [Virenwarnung auf dem iPhone in Safari: echt oder Fake?](https://getpopupblock.app/guide/de/fake-virus-warning/)
+
+### Français
+
+- [Safari ouvre des onglets tout seul sur iPhone ? Que faire](https://getpopupblock.app/guide/fr/new-tab-ads/)
+- [Bloqueur de pub inefficace sur Safari (iPhone) ? Les raisons](https://getpopupblock.app/guide/fr/adblocker-not-working/)
+- [« Bloquer les pop-up » ne fonctionne pas sur Safari (iPhone) ?](https://getpopupblock.app/guide/fr/popup-blocker-not-working/)
+- [Redirections dans Safari sur iPhone : comment les bloquer](https://getpopupblock.app/guide/fr/redirect-ads/)
+- [« Virus détecté » sur iPhone : une fausse alerte dans Safari](https://getpopupblock.app/guide/fr/fake-virus-warning/)
+
+### Português
+
+- [Safari abrindo abas sozinho no iPhone? Veja como resolver](https://getpopupblock.app/guide/pt/new-tab-ads/)
+- [Bloqueador de anúncios não funciona no Safari do iPhone?](https://getpopupblock.app/guide/pt/adblocker-not-working/)
+- [Bloqueador de pop-ups do Safari não funciona no iPhone?](https://getpopupblock.app/guide/pt/popup-blocker-not-working/)
+- [Como parar os redirecionamentos no Safari do iPhone](https://getpopupblock.app/guide/pt/redirect-ads/)
+- [Aviso de vírus no iPhone é verdadeiro? O que fazer no Safari](https://getpopupblock.app/guide/pt/fake-virus-warning/)
 
 ## Other languages
 
