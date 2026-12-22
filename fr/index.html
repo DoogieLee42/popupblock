@@ -53,6 +53,17 @@
       <div class="qa"><p class="q">Ne collecte rien</p><p class="a">Pas de compte, pas de serveur. Chaque décision est prise sur votre appareil.</p></div>
   </div>
 
+  <h2>Pourquoi le blocage de Safari ne suffit pas</h2>
+  <p class="prose">Safari a déjà un bloqueur de pop-ups (Réglages › Apps › Safari › Bloquer les pop-up). Il arrête les fenêtres qu’une page tente d’ouvrir d’elle-même, au chargement ou après un délai. Mais Safari doit laisser s’ouvrir une fenêtre juste après que vous touchez l’écran, car c’est ainsi que fonctionnent les vrais liens, les fenêtres de connexion et les pages de paiement.</p>
+  <p class="prose">Les régies publicitaires agressives exploitent justement cette faille. Un calque invisible sur la page transforme chaque toucher en toucher sur une publicité, le bouton lecture ouvre d’abord un onglet publicitaire, ou l’onglet que vous lisiez est remplacé en douce par une publicité. Les bloqueurs de publicité (bloqueurs de contenu) ne comblent pas toute la faille : ils s’appuient sur des listes d’adresses connues, et ces régies changent sans cesse d’adresse ou se cachent derrière le domaine du site.</p>
+
+  <h2>Comment PopupBlock décide quoi bloquer</h2>
+  <p class="prose">PopupBlock est un bloqueur de pop-ups conçu comme extension Safari. Au lieu de deviner quelles adresses sont des publicités, il regarde ce que votre toucher a vraiment demandé. Si vous touchez un lien qui s’ouvre dans un nouvel onglet, cet onglet s’ouvre. Tout ce que votre toucher n’a pas demandé est arrêté : un onglet publicitaire en plus, un onglet remplacé en douce, un lien dont l’adresse change au dernier moment, une page qui saute vers une publicité quelques secondes après le chargement. C’est pourquoi il arrête aussi des ruses qu’il n’a jamais vues.</p>
+  <p class="prose">En plus, plus de 2 300 serveurs de pop-ups publicitaires connus sont bloqués avant même que Safari les charge, grâce à une liste intégrée à l’app (issue d’EasyList). Rien n’est téléchargé ensuite.</p>
+
+  <h2>Ce qu’il ne fait pas</h2>
+  <p class="prose">PopupBlock n’est pas un bloqueur de bannières. Il se concentre sur les pop-ups, les nouveaux onglets et les redirections, et fonctionne avec le bloqueur de contenu que vous utilisez déjà. Il ne lit ni n’envoie votre historique, et il n’y a ni compte, ni serveur, ni outil d’analyse. Quand il bloque quelque chose, un petit avis en bas de Safari propose « Ouvrir une fois » et « Toujours autoriser ce site », pour que les fenêtres de banque et de paiement continuent de fonctionner.</p>
+
   <h2>Pour commencer</h2>
   <div class="card"><ol>
       <li><span>Ouvrez l’app <b>Réglages</b></span></li>
