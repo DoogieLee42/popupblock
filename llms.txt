@@ -55,6 +55,7 @@
 ### Español
 
 - [¿Safari abre pestañas solo en tu iPhone? Así lo evitas](https://getpopupblock.app/guide/es/new-tab-ads/)
+- [Bloqueador de ventanas emergentes para iPhone: cómo elegir](https://getpopupblock.app/guide/es/iphone-popup-blocker/)
 - [¿El bloqueador de anuncios no funciona en Safari del iPhone? Por qué pasa](https://getpopupblock.app/guide/es/adblocker-not-working/)
 - [Bloqueador de ventanas emergentes no funciona en Safari](https://getpopupblock.app/guide/es/popup-blocker-not-working/)
 - [Cómo bloquear anuncios que redirigen en Safari (iPhone)](https://getpopupblock.app/guide/es/redirect-ads/)
@@ -65,6 +66,7 @@
 ### Deutsch
 
 - [Safari öffnet von selbst neue Tabs? So stoppst du es am iPhone](https://getpopupblock.app/guide/de/new-tab-ads/)
+- [Pop-up-Blocker fürs iPhone: Welcher passt? Die 3 Arten erklärt](https://getpopupblock.app/guide/de/iphone-popup-blocker/)
 - [Werbeblocker funktioniert nicht in Safari (iPhone)? Die Gründe](https://getpopupblock.app/guide/de/adblocker-not-working/)
 - [Pop-up-Blocker in Safari funktioniert nicht? Das steckt dahinter](https://getpopupblock.app/guide/de/popup-blocker-not-working/)
 - [Safari leitet ständig weiter? Weiterleitungen am iPhone stoppen](https://getpopupblock.app/guide/de/redirect-ads/)
@@ -73,6 +75,7 @@
 ### Français
 
 - [Safari ouvre des onglets tout seul sur iPhone ? Que faire](https://getpopupblock.app/guide/fr/new-tab-ads/)
+- [Bloqueur de pop-up pour iPhone : comment choisir parmi les 3 types](https://getpopupblock.app/guide/fr/iphone-popup-blocker/)
 - [Bloqueur de pub inefficace sur Safari (iPhone) ? Les raisons](https://getpopupblock.app/guide/fr/adblocker-not-working/)
 - [« Bloquer les pop-up » ne fonctionne pas sur Safari (iPhone) ?](https://getpopupblock.app/guide/fr/popup-blocker-not-working/)
 - [Redirections dans Safari sur iPhone : comment les bloquer](https://getpopupblock.app/guide/fr/redirect-ads/)
@@ -81,6 +84,7 @@
 ### Português
 
 - [Safari abrindo abas sozinho no iPhone? Veja como resolver](https://getpopupblock.app/guide/pt/new-tab-ads/)
+- [Bloqueador de pop-up para iPhone: como escolher entre os 3 tipos](https://getpopupblock.app/guide/pt/iphone-popup-blocker/)
 - [Bloqueador de anúncios não funciona no Safari do iPhone?](https://getpopupblock.app/guide/pt/adblocker-not-working/)
 - [Bloqueador de pop-ups do Safari não funciona no iPhone?](https://getpopupblock.app/guide/pt/popup-blocker-not-working/)
 - [Como parar os redirecionamentos no Safari do iPhone](https://getpopupblock.app/guide/pt/redirect-ads/)
