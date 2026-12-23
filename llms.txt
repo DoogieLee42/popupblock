@@ -90,6 +90,22 @@
 - [Como parar os redirecionamentos no Safari do iPhone](https://getpopupblock.app/guide/pt/redirect-ads/)
 - [Aviso de vírus no iPhone é verdadeiro? O que fazer no Safari](https://getpopupblock.app/guide/pt/fake-virus-warning/)
 
+### Italiano
+
+- [Safari apre schede da solo su iPhone? Come fermarlo](https://getpopupblock.app/guide/it/new-tab-ads/)
+- [Blocco pop-up per iPhone: come scegliere tra i 3 tipi](https://getpopupblock.app/guide/it/iphone-popup-blocker/)
+- [Blocco annunci non funziona su Safari (iPhone)? I motivi](https://getpopupblock.app/guide/it/adblocker-not-working/)
+- [Blocco pop-up di Safari non funziona su iPhone? Ecco perché](https://getpopupblock.app/guide/it/popup-blocker-not-working/)
+- [Safari reindirizza ad altri siti? Come bloccarlo su iPhone](https://getpopupblock.app/guide/it/redirect-ads/)
+
+### 繁體中文
+
+- [Safari 一直自動開新分頁？iPhone 跳出廣告分頁的解決方法](https://getpopupblock.app/guide/zh-hant/new-tab-ads/)
+- [iPhone 彈出式視窗阻擋怎麼選？3 種工具的差別](https://getpopupblock.app/guide/zh-hant/iphone-popup-blocker/)
+- [Safari 擋廣告沒效？iPhone 裝了還是跳廣告的原因](https://getpopupblock.app/guide/zh-hant/adblocker-not-working/)
+- [Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因](https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/)
+- [Safari 一直自動跳轉到廣告？在 iPhone 擋下的方法](https://getpopupblock.app/guide/zh-hant/redirect-ads/)
+
 ## Other languages
 
 - 한국어: https://getpopupblock.app/
@@ -98,4 +114,6 @@
 - Deutsch: https://getpopupblock.app/de/
 - Français: https://getpopupblock.app/fr/
 - Português: https://getpopupblock.app/pt/
+- Italiano: https://getpopupblock.app/it/
+- 繁體中文: https://getpopupblock.app/zh-hant/
 - All guides: https://getpopupblock.app/guide/

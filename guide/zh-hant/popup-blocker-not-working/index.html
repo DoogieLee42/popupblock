@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="max-image-preview:large">
+<title>Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因</title>
+<meta name="description" content="iPhone 已經開啟「阻擋彈出式視窗」，Safari 還是一直跳出廣告？說明這個設定實際擋下什麼、哪些手法會繞過它，以及怎麼補上。">
+<link rel="canonical" href="https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/">
+<link rel="alternate" hreflang="de" href="https://getpopupblock.app/guide/de/popup-blocker-not-working/">
+<link rel="alternate" hreflang="en" href="https://getpopupblock.app/guide/en/popup-blocker-not-working/">
+<link rel="alternate" hreflang="es" href="https://getpopupblock.app/guide/es/popup-blocker-not-working/">
+<link rel="alternate" hreflang="fr" href="https://getpopupblock.app/guide/fr/popup-blocker-not-working/">
+<link rel="alternate" hreflang="it" href="https://getpopupblock.app/guide/it/popup-blocker-not-working/">
+<link rel="alternate" hreflang="ja" href="https://getpopupblock.app/guide/ja/popup-blocker-not-working/">
+<link rel="alternate" hreflang="ko" href="https://getpopupblock.app/guide/popup-block-not-working/">
+<link rel="alternate" hreflang="pt" href="https://getpopupblock.app/guide/pt/popup-blocker-not-working/">
+<link rel="alternate" hreflang="zh-Hant" href="https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/">
+<link rel="alternate" hreflang="x-default" href="https://getpopupblock.app/guide/en/popup-blocker-not-working/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="PopupBlock">
+<meta property="og:title" content="Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因">
+<meta property="og:description" content="iPhone 已經開啟「阻擋彈出式視窗」，Safari 還是一直跳出廣告？說明這個設定實際擋下什麼、哪些手法會繞過它，以及怎麼補上。">
+<meta property="og:url" content="https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/">
+<meta property="og:image" content="https://getpopupblock.app/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="zh_TW">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="apple-itunes-app" content="app-id=6837265236, affiliate-data=pt=129834362&amp;ct=web-zh-Hant">
+<link rel="icon" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/style.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因", "description": "iPhone 已經開啟「阻擋彈出式視窗」，Safari 還是一直跳出廣告？說明這個設定實際擋下什麼、哪些手法會繞過它，以及怎麼補上。", "inLanguage": "zh-Hant", "datePublished": "2026-12-23", "dateModified": "2026-12-23", "mainEntityOfPage": "https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/", "image": "https://getpopupblock.app/icon.png", "author": {"@type": "Person", "name": "Doogie Lee", "url": "https://getpopupblock.app/en/about/"}, "publisher": {"@type": "Organization", "name": "PopupBlock", "url": "https://getpopupblock.app/", "logo": {"@type": "ImageObject", "url": "https://getpopupblock.app/icon.png"}}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "PopupBlock", "item": "https://getpopupblock.app/"}, {"@type": "ListItem", "position": 2, "name": "使用說明", "item": "https://getpopupblock.app/guide/"}, {"@type": "ListItem", "position": 3, "name": "Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因", "item": "https://getpopupblock.app/guide/zh-hant/popup-blocker-not-working/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "iPhone 的彈出式視窗阻擋在哪裡設定？", "acceptedAnswer": {"@type": "Answer", "text": "在設定 › App › Safari 裡的「阻擋彈出式視窗」。"}}, {"@type": "Question", "name": "已經開啟阻擋，為什麼還會跳出視窗？", "acceptedAnswer": {"@type": "Answer", "text": "因為它們緊接在你點按之後打開。Safari 必須放行，不然真正的連結、登入和付款視窗也會打不開。"}}]}]}</script>
+<!-- cf-web-analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "81fd9f14be684c6b87c49714408f836f"}'></script><!-- /cf-web-analytics -->
+</head>
+<body>
+<main class="guide">
+  <nav><a class="home" href="/zh-hant/"><img src="/icon.png" alt="">PopupBlock</a><a href="/guide/">使用說明</a></nav>
+  <article>
+<p class="meta">使用說明 · 2026-12-23 · 作者：<a href="/en/about/">Doogie Lee</a>（PopupBlock 開發者）</p>
+<h1>Safari 阻擋彈出式視窗沒用？廣告還是跳出來的原因</h1>
+<p class="intro">你確認過了，設定 › App › Safari 的「阻擋彈出式視窗」是開啟的。但在某些網站，每點一下還是會開新分頁。設定沒有壞，是這些廣告本來就設計成能繞過它。</p>
+
+<h2>這個設定實際擋下什麼</h2>
+<div class="card"><p>網頁<b>自己</b>打開的視窗，例如剛載入時、過了一段時間，或你只是在捲動畫面的時候。</p></div>
+
+<h2>什麼會漏掉，為什麼</h2>
+<p>Safari 會放行<b>在你點按之後馬上打開</b>的視窗，因為真正的連結、登入和付款視窗都是這樣運作的。這類廣告就是搭上你的點按：</p>
+<div class="card"><ol>
+  <li><span><b>隱形連結</b>：透明連結蓋住網頁，點哪裡都會點到廣告。</span></li>
+  <li><span><b>被劫持的播放按鈕</b>：按下播放，先打開廣告分頁。</span></li>
+  <li><span><b>調包連結</b>：正常的連結在你點下的瞬間換掉網址。</span></li>
+  <li><span><b>分頁調包</b>：你的網頁開到新分頁，原本的分頁被轉到廣告。</span></li>
+  <li><span><b>多開一個分頁</b>：點了真正的連結，旁邊卻多開一個廣告。</span></li>
+  <li><span><b>假的關閉按鈕</b>：廣告上的 X 本身就是廣告連結。</span></li>
+  <li><span><b>載入後自己跳走</b>：完全沒有點按，過幾秒網頁就轉到廣告。這是跳轉，不是新視窗，所以這個設定管不到。</span></li>
+</ol></div>
+
+<h2>可以先檢查的項目</h2>
+<div class="card"><ul>
+  <li>在同一個畫面也開啟<b>詐騙網站警告</b>。</li>
+  <li>到設定 › App › Safari › <b>延伸功能</b>，看看有沒有不認識的項目。</li>
+  <li>到設定 › 一般 › <b>VPN 與裝置管理</b>，看看有沒有不是你安裝的描述檔。</li>
+  <li>如果只在某些網站發生，原因是那些網站的廣告，不是你的 iPhone。</li>
+</ul></div>
+
+<h2>怎麼擋下漏掉的部分</h2>
+<p>這些手法只有在網頁裡、你點下的那一刻才看得出來。你真的點了連結嗎？打開的網址相符嗎？阻擋彈出式視窗和跳轉的 Safari 延伸功能會做這個判斷，和 Safari 的設定一起使用。</p>
+<p>還在比較嗎？請看<a href="/guide/zh-hant/iphone-popup-blocker/">iPhone 彈出式視窗阻擋工具怎麼選</a>。</p>
+
+<div class="cta">
+  <img src="/icon.png" alt="" class="cta-icon">
+  <p class="cta-title">PopupBlock</p>
+  <p class="cta-text">這是 Safari 延伸功能，會擋下你沒有點的彈出式視窗，以及被偷偷調包的分頁。你真正點的連結、登入和付款視窗照常開啟。不收集任何資料。</p>
+  <p class="store"><a href="https://apps.apple.com/app/id6837265236?pt=129834362&amp;ct=web-zh-Hant&amp;mt=8"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/zh-tw" alt="從 App Store 下載" height="48"></a></p>
+  <p class="cta-sub"><a href="/zh-hant/">認識 PopupBlock：Safari 彈出式視窗阻擋工具</a> · <a href="/demo.html">在示範頁面（英文）實際測試 →</a></p>
+</div>
+
+
+<p>PopupBlock 免費版會擋下常見的彈出分頁、隱形連結，以及點連結時一起開啟的廣告分頁。Pro 還能擋下分頁調包、偽裝的跳轉、阻擋後的重新載入、調包連結、載入後的跳轉和假的關閉按鈕，可以免費試用 7 天。</p>
+
+<h2>常見問題</h2>
+<div class="card">
+  <div class="qa"><p class="q">iPhone 的彈出式視窗阻擋在哪裡設定？</p><p class="a">在設定 › App › Safari 裡的「阻擋彈出式視窗」。</p></div>
+  <div class="qa"><p class="q">已經開啟阻擋，為什麼還會跳出視窗？</p><p class="a">因為它們緊接在你點按之後打開。Safari 必須放行，不然真正的連結、登入和付款視窗也會打不開。</p></div>
+</div>
+
+<h2>相關文章</h2>
+<div class="card">
+  <p><a href="/guide/zh-hant/new-tab-ads/">Safari 一直自動開新分頁？iPhone 跳出廣告分頁的解決方法</a></p>
+  <p><a href="/guide/zh-hant/redirect-ads/">Safari 一直自動跳轉到廣告？在 iPhone 擋下的方法</a></p>
+</div>
+
+  </article>
+  <p class="copy"><a href="/zh-hant/">PopupBlock</a> · <a href="/guide/">使用說明</a> · <a href="/privacy.html">隱私權政策</a> · <a href="/en/about/">About</a><br>© 2026 Doogie Lee</p>
+</main>
+</body>
+</html>
